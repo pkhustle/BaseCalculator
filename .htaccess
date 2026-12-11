@@ -6,4 +6,5 @@ RewriteEngine On
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteRule (^|/)\.(git|svn) - [F]
+RewriteRule ^scripts/ - [F]
 </IfModule>
