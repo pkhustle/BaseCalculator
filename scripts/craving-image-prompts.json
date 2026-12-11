@@ -1,0 +1,30 @@
+{
+  "about": "One image per craving fix. Save each as assets/img/cravings/<file>, 1200x900 (4:3), WebP under 250 KB. The craving page shows a photo only once its file exists.",
+  "style": "Editorial food photograph, 45-degree angle, soft natural window light from the left, warm cream and terracotta tones, matte ceramic tableware on a light oak or linen surface, shallow depth of field, fresh and glistening, appetizing, styled by a food stylist. Single serving, the dish fills most of the frame. No text, no logos, no packaging, no hands, no people.",
+  "images": [
+    { "file": "salty-1.webp", "fix": "Crispy roasted chickpeas", "prompt": "A small ceramic bowl heaped with golden, crackly air-fried chickpeas glistening with olive oil and flecked with flaky sea salt, a few chickpeas scattered beside the bowl." },
+    { "file": "salty-2.webp", "fix": "Nutritional-yeast popcorn", "prompt": "A wide bowl of fluffy air-popped popcorn dusted with golden nutritional yeast flakes and a light sheen of olive oil." },
+    { "file": "salty-3.webp", "fix": "Cucumber chips with hummus", "prompt": "Thick-cut cucumber rounds fanned around a small bowl of creamy hummus, everything-bagel seasoning sprinkled over the cucumbers." },
+    { "file": "creamy-1.webp", "fix": "One-ingredient banana soft serve", "prompt": "A bowl of silky swirled banana soft serve with a glossy ribbon of peanut butter running through it and a dusting of cinnamon." },
+    { "file": "creamy-2.webp", "fix": "Honey-berry Greek yogurt", "prompt": "Thick white Greek yogurt in a bowl, swirled with thawed mixed berries and their deep purple juice, drizzled with golden honey." },
+    { "file": "creamy-3.webp", "fix": "Five-minute mango whip", "prompt": "A small bowl of thick, spoonable bright-orange mango whip with soft peaks, a lime wedge on the side, a spoon resting in it." },
+    { "file": "chocolate-1.webp", "fix": "Stuffed dates with dark chocolate", "prompt": "Two plump Medjool dates split open, filled with creamy peanut butter and topped with jagged shards of glossy 85% dark chocolate, on a small plate." },
+    { "file": "chocolate-2.webp", "fix": "Chocolate banana mousse", "prompt": "A small glass of dark, silky chocolate banana mousse with a smooth glossy top, a light dusting of cocoa powder and a spoon beside it." },
+    { "file": "chocolate-3.webp", "fix": "Dark chocolate raspberries", "prompt": "A bowl of frosty frozen raspberries with glossy dark chocolate drizzled over them and set hard like a shell, a pinch of flaky salt on top." },
+    { "file": "cheesy-1.webp", "fix": "Tomato cottage-cheese toast", "prompt": "A slice of toasted whole-grain bread spread thickly with cottage cheese, topped with halved red and yellow cherry tomatoes, cracked black pepper and flaky salt." },
+    { "file": "cheesy-2.webp", "fix": "Crispy parmesan broccoli", "prompt": "Air-fried broccoli florets with crispy, lacy golden parmesan edges, piled on parchment paper." },
+    { "file": "cheesy-3.webp", "fix": "Warm black-bean dip", "prompt": "A small cast-iron skillet of warm mashed black bean dip with melted cheddar on top and a spoon of salsa, red bell pepper strips alongside for dipping." },
+    { "file": "sour-1.webp", "fix": "Frozen lime grapes", "prompt": "A bowl of frosty frozen green grapes coated in fresh lime zest with a light dusting of chili-lime seasoning, a halved lime beside the bowl." },
+    { "file": "sour-2.webp", "fix": "Tart cherries and almonds", "prompt": "A small bowl of chewy dried tart cherries mixed with whole almonds, a lemon half beside it." },
+    { "file": "sour-3.webp", "fix": "Green apple with lime salt", "prompt": "Thin slices of crisp green apple fanned out on a plate, glistening with lime juice and sprinkled with flaky salt, a squeezed lime half nearby." },
+    { "file": "icy-1.webp", "fix": "Watermelon mint slush", "prompt": "A glass of bright pink watermelon slush with fresh mint leaves and a lime wheel, condensation beading on the glass." },
+    { "file": "icy-2.webp", "fix": "Frozen yogurt bark", "prompt": "Shards of frozen Greek yogurt bark studded with raspberries and blueberries and drizzled with honey, broken into pieces on parchment." },
+    { "file": "icy-3.webp", "fix": "Frozen banana pops", "prompt": "Frozen banana halves on wooden sticks, coated in peanut butter and rolled in chopped roasted peanuts, lying on parchment." },
+    { "file": "spicy-1.webp", "fix": "Chili-lime mango", "prompt": "Cubes of ripe fresh mango in a bowl dusted with red chili powder, lime wedges tucked alongside." },
+    { "file": "spicy-2.webp", "fix": "Spicy smashed edamame", "prompt": "A bowl of lightly smashed shelled edamame, glossy with sesame oil and speckled with red chili flakes and sea salt." },
+    { "file": "spicy-3.webp", "fix": "Kimchi avocado toast", "prompt": "A slice of whole-grain toast topped with mashed avocado and a pile of bright red kimchi." },
+    { "file": "bready-1.webp", "fix": "Sweet-potato toast", "prompt": "Toasted slices of orange sweet potato with lightly charred edges, topped with mashed avocado and red chili flakes, on a board." },
+    { "file": "bready-2.webp", "fix": "Banana oat mug cake", "prompt": "A fluffy golden banana oat cake rising out of a ceramic mug, a wisp of steam, a few banana slices on top." },
+    { "file": "bready-3.webp", "fix": "Hummus pita triangles", "prompt": "Toasted whole-wheat pita triangles beside a bowl of creamy hummus dusted with paprika and drizzled with olive oil." }
+  ]
+}
