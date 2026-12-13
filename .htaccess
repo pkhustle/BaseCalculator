@@ -1,5 +1,5 @@
 Options -Indexes
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
 
 <IfModule mod_rewrite.c>
 RewriteEngine On
@@ -7,4 +7,10 @@ RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteRule (^|/)\.(git|svn) - [F]
 RewriteRule ^scripts/ - [F]
+
+# Link shortener: /s/ is the admin page, /s/<code> redirects.
+RewriteRule ^s/(lib\.php|data(/|$)) - [F]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^s/([A-Za-z0-9_-]+)/?$ s/go.php?c=$1 [L]
 </IfModule>
