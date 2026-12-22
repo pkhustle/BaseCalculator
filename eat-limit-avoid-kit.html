@@ -88,6 +88,138 @@
     }
     .creator-sig b { color: var(--ink); font-weight: 650; }
     .creator-sig .chip { height: 22px; }
+
+    /* Sliding 5-Page Book Preview (First Section Below the Fold) */
+    .book-tool { align-items: stretch; }
+    .book-tool .tool-copy { justify-content: space-between; padding: 34px 32px 34px 36px; gap: 18px; }
+    .book-toc { display: grid; gap: 6px; margin-top: 14px; }
+    .book-toc-btn {
+      width: 100%; border: 0; border-radius: 12px; padding: 10px 12px;
+      background: #fdfaf6; box-shadow: inset 0 0 0 1px var(--hair);
+      display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; align-items: center; gap: 10px;
+      text-align: left; cursor: pointer;
+      transition: background-color var(--t-out) var(--ease), box-shadow var(--t-out) var(--ease), transform 90ms var(--ease);
+    }
+    .book-toc-btn:hover { background: var(--surface-hover); box-shadow: inset 0 0 0 1px #140a051f; }
+    .book-toc-btn:active { transform: scale(.99); }
+    .book-toc-btn[aria-current="true"] {
+      background: #fff; box-shadow: 0 0 0 1.5px var(--orange), 0 8px 18px -12px #501e0559;
+    }
+    .book-toc-num {
+      font-family: var(--mono); font-size: 11px; font-weight: 700; color: var(--text-3);
+      background: var(--sunk); height: 24px; border-radius: 6px; display: grid; place-items: center;
+    }
+    .book-toc-btn[aria-current="true"] .book-toc-num { background: var(--orange); color: #fff; }
+    .book-toc-name { font-size: 14px; font-weight: 600; color: var(--ink); letter-spacing: -.015em; line-height: 1.25; }
+    .book-toc-sub { display: block; font-size: 12px; font-weight: 400; color: var(--text-2); margin-top: 1px; }
+    .book-toc-arrow { font-size: 13px; color: var(--text-3); }
+    .book-toc-btn[aria-current="true"] .book-toc-arrow { color: var(--orange); font-weight: 700; }
+
+    .book-stage {
+      padding: 28px 30px 24px; min-height: 580px;
+      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px;
+    }
+    .book-stage-top {
+      position: relative; z-index: 2; width: 100%; max-width: 440px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .book-counter {
+      font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+      color: #fff0e4e0; background: #ffffff14; padding: 5px 10px; border-radius: 8px;
+      box-shadow: inset 0 0 0 1px #ffffff1f;
+    }
+    .book-zoom-btn {
+      border: 0; background: #ffffff18; color: #fff6ef; height: 30px; padding: 0 11px; border-radius: 8px;
+      font-family: var(--mono); font-size: 11px; font-weight: 600; cursor: pointer;
+      box-shadow: inset 0 0 0 1px #ffffff24; display: inline-flex; align-items: center; gap: 5px;
+      transition: background-color var(--t-out) var(--ease);
+    }
+    .book-zoom-btn:hover { background: #ffffff2e; }
+
+    /* 3D Sliding Book Page Stack */
+    .book-viewport {
+      position: relative; z-index: 2; width: 100%; max-width: 410px;
+      perspective: 1800px; touch-action: pan-y;
+    }
+    .book-deck {
+      position: relative; width: 100%; aspect-ratio: 8.5 / 11;
+      transform-style: preserve-3d;
+    }
+    .book-sheet {
+      position: absolute; inset: 0; border-radius: 4px 14px 14px 4px; overflow: hidden;
+      background: #f8f4ee; transform-origin: left center; will-change: transform, opacity;
+      box-shadow:
+        0 0 0 1px rgba(20, 10, 5, 0.12),
+        0 26px 52px -20px rgba(0, 0, 0, 0.78),
+        inset 14px 0 22px -12px rgba(20, 10, 5, 0.24);
+      transition:
+        transform 520ms cubic-bezier(.22, 1, .36, 1),
+        opacity 420ms cubic-bezier(.22, 1, .36, 1),
+        filter 420ms ease;
+      cursor: pointer; user-select: none; -webkit-user-select: none;
+    }
+    /* Book spine binding crease + turning light sheen */
+    .book-sheet::before {
+      content: ""; position: absolute; inset: 0 auto 0 0; width: 18px; z-index: 3; pointer-events: none;
+      background: linear-gradient(90deg, rgba(20, 10, 5, 0.22) 0%, rgba(255, 255, 255, 0.28) 28%, rgba(20, 10, 5, 0.06) 55%, transparent 100%);
+    }
+    .book-sheet::after {
+      content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; opacity: 0;
+      background: linear-gradient(105deg, transparent 35%, rgba(255, 255, 255, 0.22) 52%, rgba(20, 10, 5, 0.14) 72%, transparent 100%);
+      transition: opacity 420ms ease;
+    }
+    .book-sheet img { width: 100%; height: 100%; object-fit: cover; display: block; pointer-events: none; }
+
+    .book-sheet[data-state="active"] {
+      transform: translate3d(0, 0, 0) rotateY(0deg) scale(1);
+      opacity: 1; z-index: 30; filter: brightness(1);
+    }
+    .book-sheet[data-state="turned"] {
+      transform: translate3d(-112%, 4px, 40px) rotateY(-26deg) scale(.96);
+      opacity: 0; z-index: 35; pointer-events: none;
+    }
+    .book-sheet[data-state="turned"]::after { opacity: 1; }
+    .book-sheet[data-state="next-1"] {
+      transform: translate3d(10px, 3px, -20px) rotateY(0deg) scale(.975);
+      opacity: .94; z-index: 20; filter: brightness(.93); pointer-events: none;
+    }
+    .book-sheet[data-state="next-2"] {
+      transform: translate3d(19px, 6px, -40px) rotateY(0deg) scale(.95);
+      opacity: .72; z-index: 10; filter: brightness(.85); pointer-events: none;
+    }
+    .book-sheet[data-state="far"] {
+      transform: translate3d(24px, 8px, -60px) rotateY(0deg) scale(.93);
+      opacity: 0; z-index: 5; pointer-events: none;
+    }
+
+    .book-controls {
+      position: relative; z-index: 2; width: 100%; max-width: 440px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .book-nav-btn {
+      height: 40px; padding: 0 14px; border-radius: 10px; border: 0; cursor: pointer;
+      font-size: 13.5px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px;
+      background: #fff; color: var(--ink);
+      box-shadow: 0 6px 16px -8px #00000099;
+      transition: background-color var(--t-out) var(--ease), transform 90ms var(--ease), opacity var(--t-out);
+    }
+    .book-nav-btn:hover:not([disabled]) { background: #fff4ea; }
+    .book-nav-btn:active:not([disabled]) { transform: scale(.97); }
+    .book-nav-btn[disabled] { opacity: .36; cursor: not-allowed; }
+    .book-nav-btn.is-next { background: var(--orange); color: #fff; }
+    .book-nav-btn.is-next:hover:not([disabled]) { background: var(--orange-hot); }
+    .book-dots { display: flex; align-items: center; gap: 6px; }
+    .book-dot {
+      width: 8px; height: 8px; border-radius: 99px; border: 0; padding: 0; cursor: pointer;
+      background: #ffffff40; transition: width .25s var(--ease), background-color .25s var(--ease);
+    }
+    .book-dot[aria-current="true"] { width: 24px; background: #fff6ef; }
+    .book-hint { font-size: 12px; color: #fff0e48c; text-align: center; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .book-sheet { transition: opacity .15s ease; }
+      .book-sheet[data-state="turned"] { transform: none; }
+    }
     .kit-hero .hero-copy h1 {
       max-width: 15ch; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -.04em;
     }
@@ -206,9 +338,10 @@
     .book-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
     .book-price-note {
       margin-top: 22px; padding: 12px 14px; border-radius: 12px; background: #fdfaf6;
-      box-shadow: inset 0 0 0 1px var(--hair); display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      box-shadow: inset 0 0 0 1px var(--hair); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 10px;
       font-size: 13.5px;
     }
+    .book-price-note .link { white-space: nowrap; flex-shrink: 0; }
     .book-price-note s { color: var(--text-3); margin-right: 6px; }
     .book-price-note b { color: var(--good); font-weight: 650; }
 
@@ -468,6 +601,9 @@
       .final-actions { justify-content: center; }
       .explorer-tool .tool-copy { padding: 28px 22px 24px; }
       .explorer-stage { min-height: 0; padding: 24px 18px; }
+      .book-tool .tool-stage { order: -1; }
+      .book-tool .tool-copy { padding: 26px 20px 24px; }
+      .book-stage { min-height: 0; padding: 22px 18px 20px; }
     }
     @media (max-width: 767px) {
       .section { padding-top: 52px; }
@@ -629,6 +765,109 @@
             </div>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- FREE 5-PAGE SLIDING BOOK PREVIEW (FIRST SECTION BELOW THE FOLD) -->
+    <section class="section" id="sample-pages" aria-labelledby="sample-title">
+      <div class="wrap-wide">
+        <div class="section-head">
+          <span class="eyebrow"><span class="e-icon" aria-hidden="true">📖</span>Free 5-page sample</span>
+          <h2 id="sample-title">Flip through the first 5 pages of the handbook</h2>
+          <p>Slide through pages 1 to 5 right here — large-print typography, visual food decoders, and plain-English over-50 rules before you spend a cent.</p>
+        </div>
+
+        <article class="tool is-dark book-tool" id="book-preview">
+          <div class="tool-copy">
+            <div>
+              <div class="book-badges">
+                <span class="chip ok">Pages 1–5 of 40</span>
+                <span class="chip" id="book-page-chip">Cover · Front Matter</span>
+              </div>
+              <h3 id="book-page-title">Eat, Limit, Avoid After 50</h3>
+              <p id="book-page-desc">Start with the visual roadmap of the 40-page handbook: Master Food Decoder, 6 Organ Blueprints, 50 Everyday Kitchen Swaps, and the 14-Day 15-Minute Meal Framework.</p>
+
+              <div class="book-toc" role="list" aria-label="Sample pages 1 to 5" id="book-toc">
+                <button class="book-toc-btn" type="button" data-slide="0" aria-current="true">
+                  <span class="book-toc-num">01</span>
+                  <span class="book-toc-name">Handbook Cover<span class="book-toc-sub">4-part roadmap &amp; visual plate overview</span></span>
+                  <span class="book-toc-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="book-toc-btn" type="button" data-slide="1" aria-current="false">
+                  <span class="book-toc-num">02</span>
+                  <span class="book-toc-name">How to Use This Handbook<span class="book-toc-sub">The 2-Swap Rule &amp; zero-hype promise</span></span>
+                  <span class="book-toc-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="book-toc-btn" type="button" data-slide="2" aria-current="false">
+                  <span class="book-toc-num">03</span>
+                  <span class="book-toc-name">Full Table of Contents<span class="book-toc-sub">All 40 pages mapped by organ &amp; swap</span></span>
+                  <span class="book-toc-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="book-toc-btn" type="button" data-slide="3" aria-current="false">
+                  <span class="book-toc-num">04</span>
+                  <span class="book-toc-name">The 80/20 Plate Rule After 50<span class="book-toc-sub">Visual plate formula + 3 quiet shifts after 50</span></span>
+                  <span class="book-toc-arrow" aria-hidden="true">→</span>
+                </button>
+                <button class="book-toc-btn" type="button" data-slide="4" aria-current="false">
+                  <span class="book-toc-num">05</span>
+                  <span class="book-toc-name">Proteins: Muscle &amp; Strength<span class="book-toc-sub">Eat / Limit / Avoid decoder + 25–30g target</span></span>
+                  <span class="book-toc-arrow" aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="book-price-note">
+              <span>Want all <b>77 pages (5 PDFs)</b>?</span>
+              <a class="link" href="#bundle-offer">Get the full kit — $19 →</a>
+            </div>
+          </div>
+
+          <div class="tool-stage book-stage">
+            <div class="fx" aria-hidden="true">
+              <i class="fx-bg"></i><i class="fx-glow"></i><i class="fx-ring"></i><i class="fx-ring fx-ring-2"></i>
+              <i class="fx-line fx-t"></i><i class="fx-line fx-b"></i><i class="fx-line fx-l"></i><i class="fx-line fx-r"></i>
+              <i class="fx-mark fx-m1"></i><i class="fx-mark fx-m2"></i><i class="fx-mark fx-m3"></i><i class="fx-mark fx-m4"></i>
+            </div>
+
+            <div class="book-stage-top">
+              <span class="book-counter" id="book-counter">Page 1 of 5 · Sample</span>
+              <button class="book-zoom-btn" type="button" id="book-zoom-btn" data-zoom="assets/img/kitchen-kit/preview-p01.webp" data-zoom-title="Page 1 — Eat, Limit, Avoid After 50 (Cover)">Zoom page ⤢</button>
+            </div>
+
+            <div class="book-viewport" id="book-viewport" tabindex="0" aria-roledescription="book preview" aria-label="Interactive 5-page book preview. Use left and right arrow keys or click to slide pages.">
+              <div class="book-deck" id="book-deck">
+                <figure class="book-sheet" data-idx="0" data-state="active">
+                  <img src="assets/img/kitchen-kit/preview-p01.webp" alt="Page 1: Eat, Limit, Avoid After 50 Handbook Cover" width="880" height="1139">
+                </figure>
+                <figure class="book-sheet" data-idx="1" data-state="next-1">
+                  <img src="assets/img/kitchen-kit/preview-p02.webp" alt="Page 2: How to Use This Handbook — The 2-Swap Rule and medical safety note" width="880" height="1139" loading="lazy">
+                </figure>
+                <figure class="book-sheet" data-idx="2" data-state="next-2">
+                  <img src="assets/img/kitchen-kit/preview-p03.webp" alt="Page 3: Complete Table of Contents across all 4 parts" width="880" height="1139" loading="lazy">
+                </figure>
+                <figure class="book-sheet" data-idx="3" data-state="far">
+                  <img src="assets/img/kitchen-kit/preview-p04.webp" alt="Page 4: The 80/20 Plate Rule After 50 with visual plate diagram" width="880" height="1139" loading="lazy">
+                </figure>
+                <figure class="book-sheet" data-idx="4" data-state="far">
+                  <img src="assets/img/kitchen-kit/preview-p05.webp" alt="Page 5: Proteins: Protect Muscle and Strength Eat, Limit, Avoid decoder" width="880" height="1139" loading="lazy">
+                </figure>
+              </div>
+            </div>
+
+            <div class="book-controls">
+              <button class="book-nav-btn" type="button" id="book-prev" disabled>← Prev</button>
+              <div class="book-dots" role="group" aria-label="Select sample page" id="book-dots">
+                <button class="book-dot" type="button" data-slide="0" aria-label="Page 1" aria-current="true"></button>
+                <button class="book-dot" type="button" data-slide="1" aria-label="Page 2" aria-current="false"></button>
+                <button class="book-dot" type="button" data-slide="2" aria-label="Page 3" aria-current="false"></button>
+                <button class="book-dot" type="button" data-slide="3" aria-label="Page 4" aria-current="false"></button>
+                <button class="book-dot" type="button" data-slide="4" aria-label="Page 5" aria-current="false"></button>
+              </div>
+              <button class="book-nav-btn is-next" type="button" id="book-next">Next page →</button>
+            </div>
+            <p class="book-hint">Click the page, swipe, or press ← / → to turn pages</p>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -1276,6 +1515,122 @@
       });
 
       renderBook('main');
+
+      /* Interactive Sliding 5-Page Book Preview */
+      var SAMPLE_PAGES = [
+        {
+          chip: 'Page 1 · Handbook Cover',
+          title: 'Eat, Limit, Avoid After 50',
+          desc: 'Start with the 4-part roadmap of the 40-page handbook: Master Food Decoder, 6 Organ Blueprints, 50 Kitchen Swaps, and the 14-Day 15-Minute Meal Framework.',
+          src: 'assets/img/kitchen-kit/preview-p01.webp',
+          zoomTitle: 'Page 1 — Eat, Limit, Avoid After 50 (Cover)'
+        },
+        {
+          chip: 'Page 2 · Start Here',
+          title: 'How to Use This Handbook',
+          desc: 'Why strict diet plans collapse after 50 — and how the simple 2-Swap Rule builds lasting habits in two grocery trips without calorie counting or miracle hype.',
+          src: 'assets/img/kitchen-kit/preview-p02.webp',
+          zoomTitle: 'Page 2 — How to Use This Handbook'
+        },
+        {
+          chip: 'Page 3 · Full Index',
+          title: 'Table of Contents (40 Pages)',
+          desc: 'See every single chapter inside the handbook: Proteins, Oils & Smoke Points, Carbs, 6 Organ Blueprints (Joints, Blood Sugar, Kidneys, Liver, Heart, Gut), 50 Swaps & 14-Day Meal Plans.',
+          src: 'assets/img/kitchen-kit/preview-p03.webp',
+          zoomTitle: 'Page 3 — Full Table of Contents'
+        },
+        {
+          chip: 'Page 4 · Visual Formula',
+          title: 'The 80/20 Plate Rule After 50',
+          desc: 'Skip food scales forever. Use the visual plate split (half veggies, palm-sized 25–30g protein, quarter slow-fiber carbs) plus 3 quiet physiological shifts after 50.',
+          src: 'assets/img/kitchen-kit/preview-p04.webp',
+          zoomTitle: 'Page 4 — The 80/20 Plate Rule After 50'
+        },
+        {
+          chip: 'Page 5 · Chapter 1',
+          title: 'Proteins: Protect Muscle & Strength',
+          desc: 'Your first full Eat / Limit / Avoid decoder page — showing why hitting 25–30g of clean protein per meal protects legs, balance, and blood sugar better than saving protein for dinner.',
+          src: 'assets/img/kitchen-kit/preview-p05.webp',
+          zoomTitle: 'Page 5 — Proteins: Protect Muscle & Strength'
+        }
+      ];
+
+      var slideIdx = 0;
+      var sheets = Array.prototype.slice.call(document.querySelectorAll('#book-deck .book-sheet'));
+      var tocBtns = Array.prototype.slice.call(document.querySelectorAll('#book-toc [data-slide]'));
+      var dotBtns = Array.prototype.slice.call(document.querySelectorAll('#book-dots [data-slide]'));
+      var btnPrev = document.getElementById('book-prev');
+      var btnNext = document.getElementById('book-next');
+      var elCounter = document.getElementById('book-counter');
+      var elChip = document.getElementById('book-page-chip');
+      var elTitle = document.getElementById('book-page-title');
+      var elDesc = document.getElementById('book-page-desc');
+      var elZoomBtn = document.getElementById('book-zoom-btn');
+      var elViewport = document.getElementById('book-viewport');
+
+      function setSlide(idx) {
+        if (!sheets.length) return;
+        slideIdx = Math.max(0, Math.min(SAMPLE_PAGES.length - 1, idx));
+        sheets.forEach(function (sh, i) {
+          var state = 'far';
+          if (i < slideIdx) state = 'turned';
+          else if (i === slideIdx) state = 'active';
+          else if (i === slideIdx + 1) state = 'next-1';
+          else if (i === slideIdx + 2) state = 'next-2';
+          sh.dataset.state = state;
+        });
+        tocBtns.forEach(function (b, i) { b.setAttribute('aria-current', String(i === slideIdx)); });
+        dotBtns.forEach(function (b, i) { b.setAttribute('aria-current', String(i === slideIdx)); });
+        if (btnPrev) btnPrev.disabled = slideIdx === 0;
+        if (btnNext) {
+          btnNext.disabled = slideIdx === SAMPLE_PAGES.length - 1;
+          btnNext.textContent = slideIdx === SAMPLE_PAGES.length - 1 ? 'End of sample' : 'Next page →';
+        }
+        var meta = SAMPLE_PAGES[slideIdx];
+        if (elCounter) elCounter.textContent = 'Page ' + (slideIdx + 1) + ' of 5 · Sample';
+        if (elChip) elChip.textContent = meta.chip;
+        if (elTitle) elTitle.textContent = meta.title;
+        if (elDesc) elDesc.textContent = meta.desc;
+        if (elZoomBtn) {
+          elZoomBtn.dataset.zoom = meta.src;
+          elZoomBtn.dataset.zoomTitle = meta.zoomTitle;
+        }
+      }
+
+      if (btnPrev) btnPrev.addEventListener('click', function () { setSlide(slideIdx - 1); });
+      if (btnNext) btnNext.addEventListener('click', function () { setSlide(slideIdx + 1); });
+      tocBtns.forEach(function (b) { b.addEventListener('click', function () { setSlide(Number(b.dataset.slide)); }); });
+      dotBtns.forEach(function (b) { b.addEventListener('click', function () { setSlide(Number(b.dataset.slide)); }); });
+
+      /* Click left/right side of active page to turn back/forward */
+      if (elViewport) {
+        elViewport.addEventListener('click', function (e) {
+          var rect = elViewport.getBoundingClientRect();
+          var relX = (e.clientX - rect.left) / rect.width;
+          if (relX < 0.32 && slideIdx > 0) setSlide(slideIdx - 1);
+          else if (slideIdx < SAMPLE_PAGES.length - 1) setSlide(slideIdx + 1);
+          else setSlide(0);
+        });
+        elViewport.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight') { e.preventDefault(); setSlide(slideIdx + 1); }
+          else if (e.key === 'ArrowLeft') { e.preventDefault(); setSlide(slideIdx - 1); }
+        });
+        /* Touch swipe left/right */
+        var touchX = null;
+        elViewport.addEventListener('touchstart', function (e) {
+          if (e.touches && e.touches.length === 1) touchX = e.touches[0].clientX;
+        }, { passive: true });
+        elViewport.addEventListener('touchend', function (e) {
+          if (touchX == null || !e.changedTouches || !e.changedTouches.length) return;
+          var dx = e.changedTouches[0].clientX - touchX;
+          touchX = null;
+          if (Math.abs(dx) > 36) {
+            if (dx < 0) setSlide(slideIdx + 1);
+            else setSlide(slideIdx - 1);
+          }
+        }, { passive: true });
+      }
+      setSlide(0);
 
       /* Lightbox zoom for any page preview */
       var dialog = document.getElementById('kit-lightbox');
