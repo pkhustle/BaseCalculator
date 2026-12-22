@@ -36,68 +36,111 @@
       --kit-amber-bg: #fef4e3;
     }
 
-    /* Hero refinements */
-    .kit-hero .hero-copy h1 { max-width: 16ch; }
-    .kit-hero .hero-copy p { max-width: 39rem; }
-    .kit-trust {
-      margin-top: 22px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;
-      font-size: 13.5px; color: #fff0e4d6; letter-spacing: -.005em;
-    }
-    .kit-trust span { display: inline-flex; align-items: center; gap: 6px; }
-    .kit-trust svg { width: 15px; height: 15px; color: #ffc9a3; flex: none; }
+    /* Compact, high-density sales layout — maximize info above the fold */
+    .nav { top: 10px; height: 46px; }
+    .section { padding-top: 64px; }
+    .section-head { margin: 0 auto 24px; }
+    .section-head p { margin-top: 10px; font-size: 16px; }
+    .site-footer { margin-top: 64px; }
 
-    /* Floating Hero Bundle Board (overlaps dawn hero) */
-    .kit-board {
-      position: relative; z-index: 1; width: min(var(--w-wide), 100% - var(--gutter) * 2);
-      margin: -236px auto 0;
-    }
-    html.js .kit-board[data-enter] { transform: translateY(48px) scale(.97); }
-    html.js.enter-ready .kit-board[data-enter] { transform: none; transition-duration: 1.2s; }
-
-    .kit-stage-wrap {
-      border-radius: 28px; padding: 6px; background: #ffffffa8;
-      -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
-      box-shadow: 0 0 0 1px #ffffff88, 0 1px 2px #140a050d, 0 42px 92px -40px #78280588;
-    }
-    .kit-stage-inner {
-      background: var(--surface); border-radius: 22px; overflow: hidden;
-      box-shadow: 0 0 0 1px var(--hair);
-    }
-    .kit-spread-box {
-      position: relative; isolation: isolate; overflow: hidden;
-      padding: 36px 28px 26px;
+    /* Split Above-the-Fold Hero */
+    .kit-hero .hero-top {
+      padding: 68px var(--gutter) 54px;
       background:
-        radial-gradient(82% 72% at 50% 105%, #ff7a2e40, transparent 70%),
-        linear-gradient(180deg, #1b100a 0%, #140a05 100%);
+        radial-gradient(60% 40% at 50% 78%, #ff7a2e66, transparent 70%),
+        linear-gradient(180deg, var(--ink-deep) 0%, var(--ink-2) 26%, var(--rust) 62%, #c9440c 82%, var(--orange-hot) 90%, var(--peach) 96%, var(--cream) 100%);
     }
-    .kit-spread-box .fx-line { background: #ffd6be1c; }
-    .kit-spread-box .fx-mark::before, .kit-spread-box .fx-mark::after { background: #ffaa7899; }
+    .kit-hero .hero-sun { bottom: 20px; }
+    .hero-split {
+      position: relative; z-index: 1;
+      width: min(var(--w-wide), 100%); margin-inline: auto;
+      display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.08fr);
+      gap: 28px; align-items: center;
+    }
+    .kit-hero .hero-copy { text-align: left; align-items: flex-start; }
+    .kit-hero .hero-pill { margin-bottom: 12px; font-size: 13px; min-height: 30px; }
+    .kit-hero .hero-copy h1 {
+      max-width: 15ch; font-size: clamp(32px, 3.6vw, 48px); line-height: 1.04; letter-spacing: -.04em;
+    }
+    .kit-hero .hero-copy p {
+      max-width: 44ch; margin-top: 10px; font-size: clamp(15px, 1.2vw, 16.5px); line-height: 1.48;
+    }
+    .hero-price-bar {
+      margin-top: 14px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px;
+      padding: 7px 12px; border-radius: 12px;
+      background: #140a0566; box-shadow: inset 0 0 0 1px #ffffff1f;
+      -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    }
+    .hero-price-now { font-size: 28px; font-weight: 700; letter-spacing: -.04em; line-height: 1; color: #fff6ef; font-variant-numeric: tabular-nums; }
+    .hero-price-was { font-size: 15px; color: #fff0e47a; text-decoration: line-through; font-variant-numeric: tabular-nums; }
+    .hero-price-save {
+      font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+      background: #1f7a3d; color: #fff; padding: 3px 8px; border-radius: 6px;
+    }
+    .hero-price-note { font-size: 13px; color: #fff0e4cf; }
+
+    .kit-hero .hero-actions { justify-content: flex-start; margin-top: 14px; gap: 8px; }
+    .kit-hero .hero-actions .btn { height: 46px; padding: 0 18px; font-size: 15px; }
+    .kit-trust {
+      margin-top: 12px; display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 4px 14px;
+      font-size: 12.5px; color: #fff0e4de; letter-spacing: -.005em;
+    }
+    .kit-trust span { display: inline-flex; align-items: center; gap: 5px; }
+    .kit-trust svg { width: 14px; height: 14px; color: #ffc9a3; flex: none; }
+
+    /* Hero Right Visual Stage */
+    .hero-visual {
+      position: relative; isolation: isolate; overflow: hidden;
+      border-radius: 22px; padding: 14px 14px 12px;
+      background:
+        radial-gradient(88% 76% at 50% 105%, #ff7a2e4d, transparent 70%),
+        linear-gradient(180deg, #1d110a 0%, #140a05 100%);
+      box-shadow: 0 0 0 1px #ffffff24, 0 28px 60px -24px #140a05cc;
+    }
+    .hero-visual .fx-line { background: #ffd6be1c; }
+    .hero-visual .fx-mark::before, .hero-visual .fx-mark::after { background: #ffaa7899; }
     .kit-spread-top {
       position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between;
-      gap: 12px; flex-wrap: wrap; margin-bottom: 18px; padding: 0 8px;
+      gap: 8px; flex-wrap: wrap; margin-bottom: 8px; padding: 0 4px;
     }
     .kit-spread-tag {
       display: inline-flex; align-items: center; gap: 8px;
-      font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
-      color: #fff0e4e0; background: #ffffff14; padding: 5px 11px; border-radius: 8px;
+      font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+      color: #fff0e4e0; background: #ffffff14; padding: 4px 9px; border-radius: 7px;
       box-shadow: inset 0 0 0 1px #ffffff1f;
     }
     .kit-spread-val {
-      font-family: var(--mono); font-size: 12px; color: #ffc9a3; font-weight: 600;
+      font-family: var(--mono); font-size: 11.5px; color: #ffc9a3; font-weight: 600;
     }
-    .kit-spread-val s { color: #fff0e466; font-weight: 400; margin-right: 6px; }
+    .kit-spread-val s { color: #fff0e466; font-weight: 400; margin-right: 5px; }
     .kit-spread-img {
-      position: relative; z-index: 2; width: 100%; max-width: 960px; height: auto; margin: 0 auto;
-      display: block; filter: drop-shadow(0 22px 34px #00000080);
+      position: relative; z-index: 2; width: 100%; height: auto; margin: 0 auto;
+      display: block; filter: drop-shadow(0 16px 26px #00000080);
     }
 
-    /* 5-Book Strip right below the hero spread */
+    /* 5-Book Strip right below the hero (visible above the fold on desktop) */
+    .kit-board {
+      position: relative; z-index: 2; width: min(var(--w-wide), 100% - var(--gutter) * 2);
+      margin: -34px auto 0;
+    }
+    html.js .kit-board[data-enter] { transform: translateY(24px) scale(.99); }
+    html.js.enter-ready .kit-board[data-enter] { transform: none; transition-duration: .9s; }
+
+    .kit-stage-wrap {
+      border-radius: 22px; padding: 5px; background: #ffffffb8;
+      -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+      box-shadow: 0 0 0 1px #ffffff99, 0 1px 2px #140a050d, 0 28px 64px -32px #78280575;
+    }
+    .kit-stage-inner {
+      background: var(--surface); border-radius: 17px; overflow: hidden;
+      box-shadow: 0 0 0 1px var(--hair);
+    }
     .bundle-strip {
       display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px;
-      background: var(--hair); border-top: 1px solid var(--hair);
+      background: var(--hair);
     }
     .strip-item {
-      background: var(--surface); padding: 16px 15px 18px; display: flex; flex-direction: column; gap: 5px;
+      background: var(--surface); padding: 12px 13px 13px; display: flex; flex-direction: column; gap: 3px;
       text-align: left; border: 0; cursor: pointer;
       transition: background-color var(--t-out) var(--ease);
     }
@@ -105,12 +148,12 @@
     .strip-item:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
     .strip-meta {
       display: flex; align-items: center; justify-content: space-between; gap: 6px;
-      font-family: var(--mono); font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em;
+      font-family: var(--mono); font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em;
     }
     .strip-tag { padding: 2px 6px; border-radius: 5px; }
     .strip-pages { color: var(--text-3); }
-    .strip-title { font-size: 14.5px; font-weight: 600; letter-spacing: -.02em; line-height: 1.25; color: var(--ink); margin-top: 3px; }
-    .strip-val { font-size: 12.5px; color: var(--text-2); margin-top: auto; padding-top: 4px; }
+    .strip-title { font-size: 13.5px; font-weight: 600; letter-spacing: -.02em; line-height: 1.22; color: var(--ink); margin-top: 2px; }
+    .strip-val { font-size: 12px; color: var(--text-2); margin-top: auto; padding-top: 3px; }
     .strip-val b { color: var(--good); font-weight: 600; }
 
     /* Why this kit (3-column bento) */
@@ -384,19 +427,33 @@
       .offer-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 960px) {
+      .hero-split { grid-template-columns: 1fr; gap: 18px; }
+      .kit-hero .hero-copy { text-align: center; align-items: center; }
+      .kit-hero .hero-copy h1 { max-width: 17ch; }
+      .kit-hero .hero-actions, .kit-trust { justify-content: center; }
+      .hero-price-bar { justify-content: center; }
       .why-grid { grid-template-columns: 1fr; }
       .guard-grid { grid-template-columns: 1fr; }
       .final-banner { grid-template-columns: 1fr; text-align: center; padding: 28px 22px; }
       .final-banner p { margin-inline: auto; }
       .final-actions { justify-content: center; }
-      .explorer-tool .tool-copy { padding: 30px 24px 26px; }
-      .explorer-stage { min-height: 0; padding: 28px 20px; }
+      .explorer-tool .tool-copy { padding: 28px 22px 24px; }
+      .explorer-stage { min-height: 0; padding: 24px 18px; }
     }
     @media (max-width: 767px) {
-      .kit-board { margin-top: -156px; }
-      .kit-spread-box { padding: 20px 14px 18px; }
-      .stack-card { padding: 24px 18px; }
-      .buy-card { padding: 24px 18px; }
+      .section { padding-top: 52px; }
+      .kit-hero .hero-top { padding: 66px var(--gutter) 44px; }
+      .kit-hero .hero-copy h1 { font-size: clamp(27px, 7.6vw, 34px); }
+      .kit-hero .hero-copy p { font-size: 14.5px; margin-top: 8px; }
+      .hero-price-bar { margin-top: 10px; padding: 6px 10px; gap: 7px; }
+      .hero-price-now { font-size: 24px; }
+      .kit-hero .hero-actions { margin-top: 10px; }
+      .kit-hero .hero-actions .btn { height: 42px; font-size: 14.5px; }
+      .kit-trust { margin-top: 8px; font-size: 11.5px; gap: 3px 10px; }
+      .hero-visual { padding: 10px 10px 8px; border-radius: 18px; }
+      .kit-board { margin-top: -22px; }
+      .stack-card { padding: 22px 16px; }
+      .buy-card { padding: 22px 16px; }
       .charts-grid { grid-template-columns: 1fr; }
       .sticky-go { display: flex; }
       body { padding-bottom: 78px; }
@@ -448,44 +505,52 @@
     <section class="hero kit-hero" aria-labelledby="hero-title">
       <div class="hero-top" id="hero-top">
         <div class="hero-sun" aria-hidden="true"></div>
-        <div class="hero-copy">
-          <a class="hero-pill" href="#bundle-offer" data-enter style="--enter-i:0">
-            <span class="pill-icon" aria-hidden="true">🥗</span>
-            <span><b>5-PDF Printable Bundle</b> · 77 pages · Large-print 50+ edition</span>
-            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
-          </a>
-          <h1 id="hero-title" data-enter style="--enter-i:1">The Everyday Eat, Limit, Avoid Kitchen Kit</h1>
-          <p data-enter style="--enter-i:2">One <b>40-page visual handbook</b> plus <b>4 fridge-ready companions</b> — built for adults 50+ to calm daily inflammation, steady blood sugar, and protect kidneys, liver &amp; heart with normal supermarket food.</p>
-          <div class="hero-actions" data-enter style="--enter-i:3">
-            <a class="btn btn-light" href="#bundle-offer">Get the 5-PDF Bundle — $19
+        <div class="hero-split">
+          <div class="hero-copy">
+            <a class="hero-pill" href="#bundle-offer" data-enter style="--enter-i:0">
+              <span class="pill-icon" aria-hidden="true">🥗</span>
+              <span><b>5-PDF Printable Bundle</b> · 77 pages · Large-print 50+</span>
               <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
             </a>
-            <a class="btn btn-dark" href="#whats-inside">Look inside all 5 guides</a>
+            <h1 id="hero-title" data-enter style="--enter-i:1">The Everyday Eat, Limit, Avoid Kitchen Kit</h1>
+            <p data-enter style="--enter-i:2">One <b>40-page visual handbook</b> plus <b>4 fridge-ready companions</b> for adults 50+ — calm inflammation, steady blood sugar, and protect kidneys, liver &amp; heart with normal groceries.</p>
+            <div class="hero-price-bar" data-enter style="--enter-i:2">
+              <span class="hero-price-now">$19</span>
+              <span class="hero-price-was">$77 value</span>
+              <span class="hero-price-save">Save 75%</span>
+              <span class="hero-price-note">One-time · Instant ZIP</span>
+            </div>
+            <div class="hero-actions" data-enter style="--enter-i:3">
+              <a class="btn btn-light" href="#bundle-offer">Get the 5-PDF Bundle — $19
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn-dark" href="#whats-inside">Look inside all 5 guides</a>
+            </div>
+            <div class="kit-trust" data-enter style="--enter-i:3">
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Instant PDF download</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>US Letter printable + tablet</span>
+              <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>30-day guarantee</span>
+            </div>
           </div>
-          <div class="kit-trust" data-enter style="--enter-i:3">
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Instant ZIP download</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>US Letter printable + tablet/phone</span>
-            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>One-time $19 · No subscription</span>
+
+          <div class="hero-visual" data-enter style="--enter-i:2">
+            <div class="fx" aria-hidden="true">
+              <i class="fx-line fx-t"></i><i class="fx-line fx-b"></i><i class="fx-line fx-l"></i><i class="fx-line fx-r"></i>
+              <i class="fx-mark fx-m1"></i><i class="fx-mark fx-m2"></i><i class="fx-mark fx-m3"></i><i class="fx-mark fx-m4"></i>
+            </div>
+            <div class="kit-spread-top">
+              <span class="kit-spread-tag">Complete 5-Book Collection · 77 Pages</span>
+              <span class="kit-spread-val"><s>$77</s> $19 Today</span>
+            </div>
+            <img class="kit-spread-img" src="assets/img/kitchen-kit/bundle-hero-spread.webp" alt="All five PDFs in the Eat, Limit, Avoid Kitchen Kit fanned out: the 40-page Main Handbook in the center, flanked by the 6 Fridge-Ready Charts, Magnesium and Vitamins Decoder, 30 Healing Kitchen Drinks, and Grocery Label Red-Flag Card." width="1600" height="920" fetchpriority="high">
           </div>
         </div>
       </div>
 
-      <!-- FLOATING HERO BUNDLE SHOWCASE -->
+      <!-- 5-BOOK BUNDLE STRIP (ABOVE THE FOLD ON DESKTOP) -->
       <div class="kit-board" data-enter style="--enter-i:4">
         <div class="kit-stage-wrap">
           <div class="kit-stage-inner">
-            <div class="kit-spread-box">
-              <div class="fx" aria-hidden="true">
-                <i class="fx-line fx-t"></i><i class="fx-line fx-b"></i><i class="fx-line fx-l"></i><i class="fx-line fx-r"></i>
-                <i class="fx-mark fx-m1"></i><i class="fx-mark fx-m2"></i><i class="fx-mark fx-m3"></i><i class="fx-mark fx-m4"></i>
-              </div>
-              <div class="kit-spread-top">
-                <span class="kit-spread-tag">Complete 5-Book Collection · 77 Pages</span>
-                <span class="kit-spread-val"><s>$77 Value</s> Bundle Price: $19</span>
-              </div>
-              <img class="kit-spread-img" src="assets/img/kitchen-kit/bundle-hero-spread.webp" alt="All five PDFs in the Eat, Limit, Avoid Kitchen Kit fanned out: the 40-page Main Handbook in the center, flanked by the 6 Fridge-Ready Charts, Magnesium and Vitamins Decoder, 30 Healing Kitchen Drinks, and Grocery Label Red-Flag Card." width="1600" height="920" fetchpriority="high">
-            </div>
-
             <div class="bundle-strip" role="list" aria-label="Five PDFs included in the bundle">
               <button class="strip-item" type="button" data-jump-book="main">
                 <span class="strip-meta">
