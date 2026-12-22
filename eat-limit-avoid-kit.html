@@ -1,0 +1,1256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Everyday Eat, Limit, Avoid Kitchen Kit (5-PDF Bundle) | BaseCalculator</title>
+  <meta name="description" content="One 40-page large-print handbook plus 4 fridge-ready companions (77 pages total) built for adults 50+ to calm inflammation, steady blood sugar, and protect kidneys, liver & heart.">
+  <meta name="theme-color" content="#140a05">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="BaseCalculator">
+  <meta property="og:title" content="The Everyday Eat, Limit, Avoid Kitchen Kit — Complete 5-PDF Bundle ($19)">
+  <meta property="og:description" content="40-page visual handbook + 6 printable fridge charts + Magnesium & Vitamin Decoder + 30 Healing Kitchen Drinks + Grocery Label Red-Flag Card. Instant PDF download.">
+  <meta property="og:image" content="https://basecalculator.com/assets/img/kitchen-kit/og-bundle.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff7a2e'/%3E%3Cstop offset='1' stop-color='%23c2410c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Ccircle cx='16' cy='16' r='8.5' fill='none' stroke='%23fff6ef' stroke-width='2.6'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23fff6ef'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@400;500;600;700&family=Google+Sans+Flex:opsz,wght,ROND@6..144,1..1000,0..100&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="preload" as="image" href="assets/img/kitchen-kit/bundle-hero-spread.webp">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+    /* Kitchen Kit Landing Page — built on BaseCalculator's tasteskill.dev system */
+    :root {
+      --kit-forest: #1b5e3f;
+      --kit-forest-bg: #e7f6ee;
+      --kit-teal: #0f5c6e;
+      --kit-teal-bg: #e6f4f7;
+      --kit-navy: #234978;
+      --kit-navy-bg: #eaf0f8;
+      --kit-olive: #3a6b35;
+      --kit-olive-bg: #edf5eb;
+      --kit-crimson: #9e2a3b;
+      --kit-crimson-bg: #faecee;
+      --kit-amber: #b86b14;
+      --kit-amber-bg: #fef4e3;
+    }
+
+    /* Hero refinements */
+    .kit-hero .hero-copy h1 { max-width: 16ch; }
+    .kit-hero .hero-copy p { max-width: 39rem; }
+    .kit-trust {
+      margin-top: 22px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px;
+      font-size: 13.5px; color: #fff0e4d6; letter-spacing: -.005em;
+    }
+    .kit-trust span { display: inline-flex; align-items: center; gap: 6px; }
+    .kit-trust svg { width: 15px; height: 15px; color: #ffc9a3; flex: none; }
+
+    /* Floating Hero Bundle Board (overlaps dawn hero) */
+    .kit-board {
+      position: relative; z-index: 1; width: min(var(--w-wide), 100% - var(--gutter) * 2);
+      margin: -236px auto 0;
+    }
+    html.js .kit-board[data-enter] { transform: translateY(48px) scale(.97); }
+    html.js.enter-ready .kit-board[data-enter] { transform: none; transition-duration: 1.2s; }
+
+    .kit-stage-wrap {
+      border-radius: 28px; padding: 6px; background: #ffffffa8;
+      -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px);
+      box-shadow: 0 0 0 1px #ffffff88, 0 1px 2px #140a050d, 0 42px 92px -40px #78280588;
+    }
+    .kit-stage-inner {
+      background: var(--surface); border-radius: 22px; overflow: hidden;
+      box-shadow: 0 0 0 1px var(--hair);
+    }
+    .kit-spread-box {
+      position: relative; isolation: isolate; overflow: hidden;
+      padding: 36px 28px 26px;
+      background:
+        radial-gradient(82% 72% at 50% 105%, #ff7a2e40, transparent 70%),
+        linear-gradient(180deg, #1b100a 0%, #140a05 100%);
+    }
+    .kit-spread-box .fx-line { background: #ffd6be1c; }
+    .kit-spread-box .fx-mark::before, .kit-spread-box .fx-mark::after { background: #ffaa7899; }
+    .kit-spread-top {
+      position: relative; z-index: 2; display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; flex-wrap: wrap; margin-bottom: 18px; padding: 0 8px;
+    }
+    .kit-spread-tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--mono); font-size: 11.5px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+      color: #fff0e4e0; background: #ffffff14; padding: 5px 11px; border-radius: 8px;
+      box-shadow: inset 0 0 0 1px #ffffff1f;
+    }
+    .kit-spread-val {
+      font-family: var(--mono); font-size: 12px; color: #ffc9a3; font-weight: 600;
+    }
+    .kit-spread-val s { color: #fff0e466; font-weight: 400; margin-right: 6px; }
+    .kit-spread-img {
+      position: relative; z-index: 2; width: 100%; max-width: 960px; height: auto; margin: 0 auto;
+      display: block; filter: drop-shadow(0 22px 34px #00000080);
+    }
+
+    /* 5-Book Strip right below the hero spread */
+    .bundle-strip {
+      display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1px;
+      background: var(--hair); border-top: 1px solid var(--hair);
+    }
+    .strip-item {
+      background: var(--surface); padding: 16px 15px 18px; display: flex; flex-direction: column; gap: 5px;
+      text-align: left; border: 0; cursor: pointer;
+      transition: background-color var(--t-out) var(--ease);
+    }
+    .strip-item:hover { background: var(--surface-hover); transition-duration: var(--t-in); }
+    .strip-item:focus-visible { outline: 2px solid var(--focus); outline-offset: -2px; }
+    .strip-meta {
+      display: flex; align-items: center; justify-content: space-between; gap: 6px;
+      font-family: var(--mono); font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em;
+    }
+    .strip-tag { padding: 2px 6px; border-radius: 5px; }
+    .strip-pages { color: var(--text-3); }
+    .strip-title { font-size: 14.5px; font-weight: 600; letter-spacing: -.02em; line-height: 1.25; color: var(--ink); margin-top: 3px; }
+    .strip-val { font-size: 12.5px; color: var(--text-2); margin-top: auto; padding-top: 4px; }
+    .strip-val b { color: var(--good); font-weight: 600; }
+
+    /* Why this kit (3-column bento) */
+    .why-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px;
+      border-radius: 22px; overflow: hidden; background: var(--hair); box-shadow: var(--shadow-card);
+    }
+    .why-card { background: var(--surface); padding: 28px 26px 30px; display: flex; flex-direction: column; gap: 10px; }
+    .why-num {
+      font-family: var(--mono); font-size: 11.5px; font-weight: 600; color: var(--label);
+      display: inline-flex; align-items: center; gap: 6px;
+    }
+    .why-card h3 { font-size: 20px; font-weight: 600; letter-spacing: -.025em; line-height: 1.22; }
+    .why-card p { font-size: 15px; line-height: 1.55; color: var(--text-2); }
+
+    /* Interactive Bundle Explorer */
+    .explorer-tabs-wrap { display: flex; justify-content: center; margin-bottom: 24px; }
+    .explorer-tabs { flex-wrap: nowrap; }
+    .explorer-tool { align-items: stretch; }
+    .explorer-tool .tool-copy { justify-content: flex-start; padding: 38px 34px 38px 40px; }
+    .book-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+    .book-price-note {
+      margin-top: 22px; padding: 12px 14px; border-radius: 12px; background: #fdfaf6;
+      box-shadow: inset 0 0 0 1px var(--hair); display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      font-size: 13.5px;
+    }
+    .book-price-note s { color: var(--text-3); margin-right: 6px; }
+    .book-price-note b { color: var(--good); font-weight: 650; }
+
+    /* Right preview stage inside explorer */
+    .explorer-stage { padding: 34px 32px; min-height: 540px; align-content: center; }
+    .preview-shell {
+      position: relative; z-index: 2; display: grid; gap: 14px; width: 100%;
+    }
+    .preview-main-btn {
+      position: relative; display: block; width: 100%; padding: 10px; border: 0; border-radius: 16px;
+      background: #fff; cursor: zoom-in; text-align: left;
+      box-shadow: 0 0 0 1px #ffffff26, 0 28px 54px -22px #000000b3;
+      transition: transform .25s var(--ease-out-quart), box-shadow .25s var(--ease-out-quart);
+    }
+    .preview-main-btn:hover { transform: translateY(-2px); box-shadow: 0 0 0 1px #ffffff40, 0 34px 62px -20px #000000cc; }
+    .preview-main-btn img {
+      width: 100%; height: auto; max-height: 410px; object-fit: contain; border-radius: 10px; background: #f8f4ee;
+      margin: 0 auto;
+    }
+    .zoom-badge {
+      position: absolute; right: 18px; bottom: 18px;
+      background: #140a05d9; color: #fff6ef; font-family: var(--mono); font-size: 11px; font-weight: 600;
+      padding: 5px 10px; border-radius: 8px; -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+      display: inline-flex; align-items: center; gap: 5px;
+    }
+    .preview-thumbs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .thumb-btn {
+      border: 0; padding: 5px; border-radius: 12px; background: #ffffff1a; cursor: pointer;
+      box-shadow: inset 0 0 0 1px #ffffff24; display: flex; flex-direction: column; gap: 6px;
+      transition: background-color var(--t-out) var(--ease), transform .2s var(--ease-out-quart), box-shadow var(--t-out) var(--ease);
+    }
+    .thumb-btn:hover { background: #ffffff29; transform: translateY(-2px); }
+    .thumb-btn[aria-pressed=true] { background: #fff; box-shadow: 0 0 0 2px var(--orange), 0 10px 22px -10px #00000099; }
+    .thumb-btn img { width: 100%; height: auto; aspect-ratio: 8.5 / 11; object-fit: cover; object-position: top; border-radius: 8px; }
+    .thumb-lbl {
+      font-family: var(--mono); font-size: 10.5px; font-weight: 600; text-align: center;
+      color: #fff0e4d9; padding: 0 2px 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    }
+    .thumb-btn[aria-pressed=true] .thumb-lbl { color: var(--ink); }
+
+    /* 6 Fridge Charts Showcase Grid */
+    .charts-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
+    }
+    .chart-card {
+      background: var(--surface); border-radius: 22px; padding: 14px 14px 18px;
+      box-shadow: var(--shadow-card); display: flex; flex-direction: column; gap: 12px;
+      transition: transform .25s var(--ease-out-quart), box-shadow .25s var(--ease-out-quart);
+    }
+    .chart-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lift); }
+    .chart-shot {
+      position: relative; border: 0; padding: 0; background: #f8f4ee; border-radius: 14px; overflow: hidden;
+      cursor: zoom-in; width: 100%; box-shadow: inset 0 0 0 1px var(--hair);
+    }
+    .chart-shot img {
+      width: 100%; height: auto; aspect-ratio: 8.5 / 11; object-fit: cover; object-position: top;
+      transition: transform .5s var(--ease-out-quart);
+    }
+    .chart-card:hover .chart-shot img { transform: scale(1.025); }
+    .chart-meta { padding: 0 4px; display: flex; flex-direction: column; gap: 5px; }
+    .chart-pill {
+      align-self: flex-start; font-family: var(--mono); font-size: 10.5px; font-weight: 700;
+      letter-spacing: .04em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px;
+    }
+    .chart-meta h3 { font-size: 17px; font-weight: 600; letter-spacing: -.02em; line-height: 1.25; }
+    .chart-meta p { font-size: 13.5px; line-height: 1.45; color: var(--text-2); }
+
+    /* Bundle Pricing & Checkout Section */
+    .offer-grid {
+      display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 22px; align-items: start;
+    }
+    .stack-card {
+      background: var(--surface); border-radius: 26px; padding: 32px 30px; box-shadow: var(--shadow-card);
+    }
+    .stack-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; padding-bottom: 20px; border-bottom: 1px solid var(--hair); }
+    .stack-head h3 { font-size: 24px; font-weight: 600; letter-spacing: -.03em; line-height: 1.18; }
+    .stack-head p { font-size: 14.5px; color: var(--text-2); margin-top: 4px; }
+    .stack-list { display: grid; }
+    .stack-row {
+      display: grid; grid-template-columns: 54px minmax(0, 1fr) auto; gap: 14px; align-items: center;
+      padding: 15px 0; border-bottom: 1px solid var(--hair);
+    }
+    .stack-row:last-child { border-bottom: 0; padding-bottom: 4px; }
+    .stack-thumb {
+      width: 54px; height: auto; aspect-ratio: 8.5 / 11; border-radius: 8px; object-fit: cover; object-position: top;
+      box-shadow: 0 0 0 1px var(--hair), 0 4px 10px -4px #501e0540; background: #f8f4ee; cursor: zoom-in;
+    }
+    .stack-info b { display: block; font-size: 15.5px; font-weight: 600; letter-spacing: -.015em; line-height: 1.25; }
+    .stack-info span { display: block; font-size: 13.5px; color: var(--text-2); margin-top: 2px; line-height: 1.4; }
+    .stack-val { text-align: right; white-space: nowrap; }
+    .stack-val s { display: block; font-family: var(--mono); font-size: 12.5px; color: var(--text-3); }
+    .stack-val strong { font-family: var(--mono); font-size: 12px; font-weight: 700; color: var(--good); text-transform: uppercase; }
+
+    .stack-total-bar {
+      margin-top: 18px; padding: 14px 16px; border-radius: 14px; background: #fdfaf6;
+      box-shadow: inset 0 0 0 1px var(--hair); display: flex; justify-content: space-between; align-items: center; gap: 12px;
+      flex-wrap: wrap; font-size: 14px;
+    }
+    .stack-total-bar b { font-size: 15px; }
+
+    /* Right Checkout Card (Dark Atmospheric Tasteskill Stage) */
+    .buy-card {
+      position: relative; isolation: isolate; overflow: hidden; border-radius: 26px; padding: 30px 28px;
+      color: #fff6ef;
+      background:
+        radial-gradient(95% 75% at 50% 108%, #ff5b1499, #ff5b1400 72%),
+        linear-gradient(180deg, var(--ink-2) 0%, var(--ink-deep) 74%);
+      box-shadow: 0 0 0 1px #ffffff18, 0 34px 70px -30px #140a05cc;
+    }
+    .buy-card .fx-line { background: #ffd6be1c; }
+    .buy-card .fx-mark::before, .buy-card .fx-mark::after { background: #ffaa7899; }
+    .buy-inner { position: relative; z-index: 2; display: grid; gap: 18px; }
+    .buy-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .buy-save {
+      font-family: var(--mono); font-size: 11.5px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+      background: #1f7a3d; color: #fff; padding: 4px 10px; border-radius: 7px;
+    }
+    .buy-price-row { display: flex; align-items: baseline; gap: 12px; }
+    .buy-price {
+      font-size: 56px; font-weight: 650; letter-spacing: -.045em; line-height: 1; font-variant-numeric: tabular-nums;
+      color: #fff6ef;
+    }
+    .buy-was { font-size: 20px; color: #fff0e46b; text-decoration: line-through; font-variant-numeric: tabular-nums; }
+    .buy-term { font-size: 14px; color: #fff0e4c2; }
+
+    /* Optional +$9 Order Bump Box inside Checkout Card */
+    .bump-box {
+      background: #ffffff; color: var(--ink); border-radius: 16px; padding: 16px;
+      box-shadow: 0 14px 32px -12px #00000080; display: grid; gap: 12px;
+      border: 2px solid transparent; transition: border-color var(--t-out) var(--ease);
+    }
+    .bump-box.is-checked { border-color: var(--orange); }
+    .bump-label {
+      display: grid; grid-template-columns: 22px 1fr; gap: 10px; align-items: start; cursor: pointer;
+    }
+    .bump-label input {
+      width: 20px; height: 20px; margin-top: 2px; accent-color: var(--orange); cursor: pointer;
+    }
+    .bump-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 3px; }
+    .bump-head b { font-size: 14.5px; font-weight: 650; letter-spacing: -.015em; }
+    .bump-desc { font-size: 13px; line-height: 1.45; color: var(--text-2); }
+    .bump-shots { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+    .bump-shots button {
+      border: 0; padding: 0; background: #f8f4ee; border-radius: 8px; overflow: hidden; cursor: zoom-in;
+      box-shadow: inset 0 0 0 1px var(--hair);
+    }
+    .bump-shots img { width: 100%; height: auto; aspect-ratio: 8.5 / 11; object-fit: contain; background: #fff; }
+
+    .btn-go {
+      min-height: 56px; height: auto; width: 100%; padding: 14px 22px; font-size: 16.5px; font-weight: 600;
+      white-space: normal; text-align: center;
+      background: var(--orange); color: #fff; box-shadow: 0 14px 28px -12px #ff5b14cc;
+    }
+    .btn-go:hover { background: var(--orange-hot); }
+    .buy-perks { display: grid; gap: 8px; font-size: 13.5px; color: #fff0e4d6; }
+    .buy-perks li { display: flex; align-items: center; gap: 9px; }
+    .buy-perks svg { width: 16px; height: 16px; color: #ffc9a3; flex: none; }
+    .buy-guarantee {
+      padding-top: 14px; border-top: 1px solid #ffffff1c; font-size: 12.5px; line-height: 1.5; color: #fff0e49e;
+    }
+
+    /* Honest Guardrails 2-col */
+    .guard-grid {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px;
+    }
+    .guard-card { background: var(--surface); border-radius: 22px; padding: 28px; box-shadow: var(--shadow-card); }
+    .guard-card h3 { font-size: 20px; font-weight: 600; letter-spacing: -.025em; margin-top: 10px; }
+    .guard-list { display: grid; gap: 11px; margin-top: 16px; }
+    .guard-list li { display: grid; grid-template-columns: 20px 1fr; gap: 10px; font-size: 15px; line-height: 1.5; color: var(--text-2); }
+    .guard-list li b { color: var(--ink); font-weight: 600; }
+    .guard-list svg { width: 20px; height: 20px; margin-top: 2px; }
+    .guard-yes svg { color: var(--good); }
+    .guard-no svg { color: var(--fail); }
+
+    /* FAQ accordion */
+    .qa-wrap { max-width: 780px; margin: 0 auto; }
+    .qa { border-radius: 22px; background: #fff; box-shadow: var(--shadow-card); overflow: hidden; }
+    .qa details + details { border-top: 1px solid var(--hair); }
+    .qa summary {
+      list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px;
+      padding: 20px 24px; font-size: 17px; font-weight: 600; letter-spacing: -.02em; line-height: 1.35;
+    }
+    .qa summary::-webkit-details-marker { display: none; }
+    .qa summary::after {
+      content: "+"; flex: none; width: 28px; height: 28px; border-radius: 99px; background: var(--sunk);
+      display: grid; place-items: center; font-weight: 500; transition: transform var(--t-out) var(--ease);
+    }
+    .qa details[open] summary::after { transform: rotate(45deg); }
+    .qa summary:hover { background: var(--surface-hover); }
+    .qa details p { padding: 0 24px 22px; font-size: 15.5px; line-height: 1.6; color: var(--text-2); }
+
+    /* Final CTA banner */
+    .final-banner {
+      display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .95fr); gap: 28px; align-items: center;
+      padding: 36px 38px; border-radius: 28px; color: #fff6ef;
+      background:
+        radial-gradient(90% 80% at 85% 115%, #ff5b1475, #ff5b1400 72%),
+        linear-gradient(180deg, var(--ink-2), var(--ink-deep));
+      box-shadow: 0 0 0 1px #ffffff16, 0 34px 70px -30px #140a05cc;
+    }
+    .final-banner h2 { color: #fff6ef; font-size: clamp(28px, 3.2vw, 40px); font-weight: 600; letter-spacing: -.035em; line-height: 1.08; }
+    .final-banner p { margin-top: 12px; color: #fff0e4c9; font-size: 16px; line-height: 1.55; max-width: 44ch; }
+    .final-actions { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .final-actions .btn-go { width: auto; padding: 0 26px; }
+    .final-banner img { width: 100%; height: auto; filter: drop-shadow(0 20px 28px #00000080); }
+
+    /* Lightbox Dialog */
+    dialog.kit-lightbox {
+      margin: auto; padding: 0; border: 0; border-radius: 20px; max-width: min(92vw, 760px); max-height: 92dvh;
+      background: transparent; overflow: visible;
+    }
+    dialog.kit-lightbox::backdrop { background: rgba(20, 10, 5, 0.82); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+    .lb-box {
+      position: relative; background: #fff; padding: 12px; border-radius: 18px;
+      box-shadow: 0 30px 70px -15px #000; display: grid; gap: 10px;
+    }
+    .lb-box img { width: 100%; max-height: 80dvh; object-fit: contain; border-radius: 10px; background: #f8f4ee; }
+    .lb-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; }
+    .lb-title { font-size: 14px; font-weight: 600; color: var(--ink); }
+    .lb-close {
+      height: 36px; padding: 0 14px; border-radius: 10px; border: 0; background: var(--sunk); color: var(--ink);
+      font-size: 13.5px; font-weight: 600;
+    }
+    .lb-close:hover { background: #e8dfd4; }
+
+    /* Mobile Sticky Buy Bar */
+    .sticky-go {
+      position: fixed; z-index: 60; left: 12px; right: 12px; bottom: 12px; display: none;
+      align-items: center; justify-content: space-between; gap: 12px;
+      padding: 8px 8px 8px 16px; border-radius: 16px; background: #fffffff2; color: var(--ink);
+      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+      box-shadow: 0 0 0 1px #140a0514, 0 16px 36px -14px #501e0573;
+      transform: translateY(140%); transition: transform .35s var(--ease-out-quart);
+    }
+    .sticky-go.show { transform: none; }
+    .sticky-go b { display: block; font-size: 14.5px; letter-spacing: -.02em; }
+    .sticky-go .sg-sub { font-size: 12px; color: var(--text-3); }
+    .sticky-go .btn { height: 44px; background: var(--orange); color: #fff; font-weight: 600; padding: 0 16px; }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .bundle-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .bundle-strip .strip-item:last-child { grid-column: 1 / -1; }
+      .charts-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .offer-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 960px) {
+      .why-grid { grid-template-columns: 1fr; }
+      .guard-grid { grid-template-columns: 1fr; }
+      .final-banner { grid-template-columns: 1fr; text-align: center; padding: 28px 22px; }
+      .final-banner p { margin-inline: auto; }
+      .final-actions { justify-content: center; }
+      .explorer-tool .tool-copy { padding: 30px 24px 26px; }
+      .explorer-stage { min-height: 0; padding: 28px 20px; }
+    }
+    @media (max-width: 767px) {
+      .kit-board { margin-top: -156px; }
+      .kit-spread-box { padding: 20px 14px 18px; }
+      .stack-card { padding: 24px 18px; }
+      .buy-card { padding: 24px 18px; }
+      .charts-grid { grid-template-columns: 1fr; }
+      .sticky-go { display: flex; }
+      body { padding-bottom: 78px; }
+    }
+    @media (max-width: 560px) {
+      .bundle-strip { grid-template-columns: 1fr; }
+      .bundle-strip .strip-item:last-child { grid-column: auto; }
+      .stack-row { grid-template-columns: 44px minmax(0, 1fr); gap: 10px 12px; }
+      .stack-val { grid-column: 2; text-align: left; display: flex; align-items: center; gap: 8px; }
+      .final-actions .btn-go { width: 100%; }
+      .explorer-tabs { width: 100%; }
+      .buy-inner, .bump-box, .bump-label > div, .stack-card { min-width: 0; }
+      .buy-top { flex-wrap: wrap; }
+      .btn-go { font-size: 15px; padding: 12px 16px; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#whats-inside">Skip to the bundle</a>
+
+  <header class="nav" id="nav">
+    <a class="nav-logo" href="index.html" aria-label="BaseCalculator home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff7a2e"/><stop offset="1" stop-color="#c2410c"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="url(#lg)"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="#fff6ef" stroke-width="2.6"/><circle cx="16" cy="16" r="3" fill="#fff6ef"/></svg>
+      BaseCalculator
+    </a>
+    <nav class="nav-links" aria-label="Page sections">
+      <a href="#whats-inside">5-PDF Bundle</a>
+      <a href="#fridge-charts">6 Fridge Charts</a>
+      <a href="#bundle-offer">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-end">
+      <a class="nav-cta" href="#bundle-offer">Get the kit — $19</a>
+      <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><span></span></button>
+    </div>
+    <div class="nav-panel" id="nav-panel" data-open="false">
+      <p class="nav-panel-label">Eat, Limit, Avoid Kitchen Kit</p>
+      <a href="#whats-inside"><span><span aria-hidden="true">📚</span> Look inside all 5 guides</span> <span aria-hidden="true">→</span></a>
+      <a href="#fridge-charts"><span><span aria-hidden="true">🧊</span> See all 6 fridge charts</span> <span aria-hidden="true">→</span></a>
+      <a href="#bundle-offer"><span><span aria-hidden="true">🎁</span> Get the $19 bundle</span> <span aria-hidden="true">→</span></a>
+      <a href="#faq"><span><span aria-hidden="true">❓</span> Questions &amp; answers</span> <span aria-hidden="true">→</span></a>
+      <p class="nav-panel-label">Free BaseCalculator Tools</p>
+      <a href="index.html"><span><span aria-hidden="true">🧮</span> All ten free nutrition tools</span> <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero kit-hero" aria-labelledby="hero-title">
+      <div class="hero-top" id="hero-top">
+        <div class="hero-sun" aria-hidden="true"></div>
+        <div class="hero-copy">
+          <a class="hero-pill" href="#bundle-offer" data-enter style="--enter-i:0">
+            <span class="pill-icon" aria-hidden="true">🥗</span>
+            <span><b>5-PDF Printable Bundle</b> · 77 pages · Large-print 50+ edition</span>
+            <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          </a>
+          <h1 id="hero-title" data-enter style="--enter-i:1">The Everyday Eat, Limit, Avoid Kitchen Kit</h1>
+          <p data-enter style="--enter-i:2">One <b>40-page visual handbook</b> plus <b>4 fridge-ready companions</b> — built for adults 50+ to calm daily inflammation, steady blood sugar, and protect kidneys, liver &amp; heart with normal supermarket food.</p>
+          <div class="hero-actions" data-enter style="--enter-i:3">
+            <a class="btn btn-light" href="#bundle-offer">Get the 5-PDF Bundle — $19
+              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn-dark" href="#whats-inside">Look inside all 5 guides</a>
+          </div>
+          <div class="kit-trust" data-enter style="--enter-i:3">
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Instant ZIP download</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>US Letter printable + tablet/phone</span>
+            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>One-time $19 · No subscription</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- FLOATING HERO BUNDLE SHOWCASE -->
+      <div class="kit-board" data-enter style="--enter-i:4">
+        <div class="kit-stage-wrap">
+          <div class="kit-stage-inner">
+            <div class="kit-spread-box">
+              <div class="fx" aria-hidden="true">
+                <i class="fx-line fx-t"></i><i class="fx-line fx-b"></i><i class="fx-line fx-l"></i><i class="fx-line fx-r"></i>
+                <i class="fx-mark fx-m1"></i><i class="fx-mark fx-m2"></i><i class="fx-mark fx-m3"></i><i class="fx-mark fx-m4"></i>
+              </div>
+              <div class="kit-spread-top">
+                <span class="kit-spread-tag">Complete 5-Book Collection · 77 Pages</span>
+                <span class="kit-spread-val"><s>$77 Value</s> Bundle Price: $19</span>
+              </div>
+              <img class="kit-spread-img" src="assets/img/kitchen-kit/bundle-hero-spread.webp" alt="All five PDFs in the Eat, Limit, Avoid Kitchen Kit fanned out: the 40-page Main Handbook in the center, flanked by the 6 Fridge-Ready Charts, Magnesium and Vitamins Decoder, 30 Healing Kitchen Drinks, and Grocery Label Red-Flag Card." width="1600" height="920" fetchpriority="high">
+            </div>
+
+            <div class="bundle-strip" role="list" aria-label="Five PDFs included in the bundle">
+              <button class="strip-item" type="button" data-jump-book="main">
+                <span class="strip-meta">
+                  <span class="strip-tag" style="background:var(--kit-forest-bg);color:var(--kit-forest)">Main Book</span>
+                  <span class="strip-pages">40 pp</span>
+                </span>
+                <span class="strip-title">Eat, Limit, Avoid After 50</span>
+                <span class="strip-val"><s>$29</s> · <b>Included</b></span>
+              </button>
+              <button class="strip-item" type="button" data-jump-book="charts">
+                <span class="strip-meta">
+                  <span class="strip-tag" style="background:var(--kit-navy-bg);color:var(--kit-navy)">Bonus 01</span>
+                  <span class="strip-pages">6 pp</span>
+                </span>
+                <span class="strip-title">6 Fridge-Ready Printable Charts</span>
+                <span class="strip-val"><s>$15</s> · <b>Included</b></span>
+              </button>
+              <button class="strip-item" type="button" data-jump-book="comp2">
+                <span class="strip-meta">
+                  <span class="strip-tag" style="background:var(--kit-teal-bg);color:var(--kit-teal)">Bonus 02</span>
+                  <span class="strip-pages">12 pp</span>
+                </span>
+                <span class="strip-title">Magnesium &amp; Vitamin Decoder</span>
+                <span class="strip-val"><s>$12</s> · <b>Included</b></span>
+              </button>
+              <button class="strip-item" type="button" data-jump-book="comp3">
+                <span class="strip-meta">
+                  <span class="strip-tag" style="background:var(--kit-amber-bg);color:var(--kit-amber)">Bonus 03</span>
+                  <span class="strip-pages">13 pp</span>
+                </span>
+                <span class="strip-title">30 Healing Kitchen Drinks</span>
+                <span class="strip-val"><s>$12</s> · <b>Included</b></span>
+              </button>
+              <button class="strip-item" type="button" data-jump-book="comp4">
+                <span class="strip-meta">
+                  <span class="strip-tag" style="background:var(--kit-crimson-bg);color:var(--kit-crimson)">Bonus 04</span>
+                  <span class="strip-pages">6 pp</span>
+                </span>
+                <span class="strip-title">Grocery Label Red-Flag Card</span>
+                <span class="strip-val"><s>$9</s> · <b>Included</b></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY THIS BUNDLE BEATS ANOTHER DIET BOOK -->
+    <section class="section" aria-labelledby="why-title">
+      <div class="wrap-wide">
+        <div class="section-head">
+          <span class="eyebrow"><span class="e-icon" aria-hidden="true">🧭</span>Built for daily use</span>
+          <h2 id="why-title">Five seconds at the fridge beats 300 pages on a shelf</h2>
+          <p>Every page is laid out to read at a glance while you cook or shop — large type, real grocery swaps, and zero confusing nutrition jargon.</p>
+        </div>
+        <div class="why-grid">
+          <div class="why-card">
+            <span class="why-num">01 · COLOR-CODED CLARITY</span>
+            <h3>Eat More. Limit. Avoid.</h3>
+            <p>Stop guessing which foods help stiff joints, blood sugar, or kidneys. Every chart sorts normal supermarket groceries into three unmistakable traffic-light columns.</p>
+          </div>
+          <div class="why-card">
+            <span class="why-num">02 · PRINTABLE + LARGE PRINT</span>
+            <h3>Made to tape on the fridge</h3>
+            <p>Clean US Letter layouts with high-contrast 13–14pt type, a 1-page Symptom-to-Cup wheel for your tea cabinet, and a fold-in-half wallet card for grocery aisles.</p>
+          </div>
+          <div class="why-card">
+            <span class="why-num">03 · ZERO MIRACLE HYPE</span>
+            <h3>Food first, honest safety notes</h3>
+            <p>Every guide includes “Claim vs. Reality” checks and clear cautions for kidney disease (CKD 3–5), blood thinners, acid reflux, and blood pressure medications.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE LOOK INSIDE ALL 5 GUIDES -->
+    <section class="section" id="whats-inside" aria-labelledby="inside-title">
+      <div class="wrap-wide">
+        <div class="section-head">
+          <span class="eyebrow"><span class="e-icon" aria-hidden="true">📖</span>Inside the $19 bundle</span>
+          <h2 id="inside-title">Peek inside all 5 PDFs before you buy</h2>
+          <p>One main handbook anchored by four specialized companions. Switch tabs to inspect real pages from every guide — click any page to zoom.</p>
+        </div>
+
+        <div class="explorer-tabs-wrap">
+          <div class="tabs explorer-tabs" role="tablist" aria-label="Bundle guides" id="book-tabs">
+            <button class="tab" type="button" role="tab" aria-pressed="true" aria-selected="true" data-book="main">1. Main Book (40 pp)</button>
+            <button class="tab" type="button" role="tab" aria-pressed="false" aria-selected="false" data-book="charts">2. 6 Fridge Charts</button>
+            <button class="tab" type="button" role="tab" aria-pressed="false" aria-selected="false" data-book="comp2">3. Magnesium &amp; Vitamins</button>
+            <button class="tab" type="button" role="tab" aria-pressed="false" aria-selected="false" data-book="comp3">4. 30 Kitchen Drinks</button>
+            <button class="tab" type="button" role="tab" aria-pressed="false" aria-selected="false" data-book="comp4">5. Grocery Label Card</button>
+          </div>
+        </div>
+
+        <article class="tool is-dark explorer-tool" id="book-explorer" aria-live="polite">
+          <div class="tool-copy">
+            <div class="book-badges">
+              <span class="chip ok" id="exp-badge">Main Handbook · 40 Pages</span>
+              <span class="chip" id="exp-format">US Letter + Tablet PDF</span>
+            </div>
+            <h3 id="exp-title">Eat, Limit, Avoid After 50</h3>
+            <p id="exp-desc">The plain-English food and organ protection handbook. Covers daily proteins, cooking oils, carbs, drinks, 6 organ blueprints, 50 kitchen swaps, and a 14-day 15-minute meal framework.</p>
+            <ul class="tool-points" id="exp-points"></ul>
+            <div class="book-price-note">
+              <span id="exp-val">Standalone value: <s>$29</s> <b>Included in $19 bundle</b></span>
+              <a class="link" href="#bundle-offer">Get the full kit →</a>
+            </div>
+          </div>
+
+          <div class="tool-stage explorer-stage">
+            <div class="fx" aria-hidden="true">
+              <i class="fx-bg"></i><i class="fx-glow"></i><i class="fx-ring"></i><i class="fx-ring fx-ring-2"></i>
+              <i class="fx-line fx-t"></i><i class="fx-line fx-b"></i><i class="fx-line fx-l"></i><i class="fx-line fx-r"></i>
+              <i class="fx-mark fx-m1"></i><i class="fx-mark fx-m2"></i><i class="fx-mark fx-m3"></i><i class="fx-mark fx-m4"></i>
+            </div>
+            <div class="preview-shell">
+              <button class="preview-main-btn" type="button" id="exp-main-btn" aria-label="Zoom selected page preview">
+                <img id="exp-main-img" src="assets/img/kitchen-kit/main-cover.webp" alt="Eat, Limit, Avoid After 50 cover page" width="760" height="983">
+                <span class="zoom-badge" aria-hidden="true">Click to zoom</span>
+              </button>
+              <div class="preview-thumbs" id="exp-thumbs" role="group" aria-label="Sample pages"></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ALL 6 FRIDGE CHARTS GALLERY -->
+    <section class="section" id="fridge-charts" aria-labelledby="charts-title">
+      <div class="wrap-wide">
+        <div class="section-head">
+          <span class="eyebrow"><span class="e-icon" aria-hidden="true">🧊</span>Companion 1 · All 6 included</span>
+          <h2 id="charts-title">Six fridge-ready charts tailored to over-50 health goals</h2>
+          <p>Print the one that matters most to you today, or keep all six in a kitchen binder. Every chart includes Eat / Limit / Avoid lists, a myth-buster table, and a 2-minute daily win.</p>
+        </div>
+
+        <div class="charts-grid">
+          <article class="chart-card">
+            <button class="chart-shot" type="button" data-zoom="assets/img/kitchen-kit/chart-01-inflammation.webp" data-zoom-title="Fridge Chart 01 — Anti-Inflammatory Foods">
+              <img src="assets/img/kitchen-kit/chart-01-inflammation.webp" alt="Anti-Inflammatory Foods printable fridge chart" width="760" height="983" loading="lazy" decoding="async">
+            </button>
+            <div class="chart-meta">
+              <span class="chart-pill" style="background:var(--kit-forest-bg);color:var(--kit-forest)">Chart 01 · Joints &amp; Comfort</span>
+              <h3>Anti-Inflammatory Foods</h3>
+              <p>Omega-3 fish, berries, EVOO, and spices that calm daily stiffness — plus nightshade and turmeric reality checks.</p>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <button class="chart-shot" type="button" data-zoom="assets/img/kitchen-kit/chart-02-blood-sugar.webp" data-zoom-title="Fridge Chart 02 — Blood Sugar & Glycemic Guide">
+              <img src="assets/img/kitchen-kit/chart-02-blood-sugar.webp" alt="Blood Sugar and Glycemic Guide printable fridge chart" width="760" height="983" loading="lazy" decoding="async">
+            </button>
+            <div class="chart-meta">
+              <span class="chart-pill" style="background:var(--kit-teal-bg);color:var(--kit-teal)">Chart 02 · Steady Glucose</span>
+              <h3>Blood Sugar &amp; Glycemic Guide</h3>
+              <p>Protein anchors, fiber-first meal order, post-meal walking tricks, and sneaky “no-added-sugar” juice traps.</p>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <button class="chart-shot" type="button" data-zoom="assets/img/kitchen-kit/chart-03-kidney.webp" data-zoom-title="Fridge Chart 03 — Kidney-Friendly Foods">
+              <img src="assets/img/kitchen-kit/chart-03-kidney.webp" alt="Kidney-Friendly Foods printable fridge chart" width="760" height="983" loading="lazy" decoding="async">
+            </button>
+            <div class="chart-meta">
+              <span class="chart-pill" style="background:var(--kit-navy-bg);color:var(--kit-navy)">Chart 03 · Kidney &amp; PHOS</span>
+              <h3>Kidney-Friendly Foods</h3>
+              <p>Low-sodium produce, spotting hidden “PHOS” additives in dark colas and deli meats, plus CKD Stage 3–5 doctor caveats.</p>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <button class="chart-shot" type="button" data-zoom="assets/img/kitchen-kit/chart-04-liver.webp" data-zoom-title="Fridge Chart 04 — Fatty Liver Support Foods">
+              <img src="assets/img/kitchen-kit/chart-04-liver.webp" alt="Fatty Liver Support Foods printable fridge chart" width="760" height="983" loading="lazy" decoding="async">
+            </button>
+            <div class="chart-meta">
+              <span class="chart-pill" style="background:var(--kit-olive-bg);color:var(--kit-olive)">Chart 04 · Metabolic Reset</span>
+              <h3>Fatty Liver Support</h3>
+              <p>Bitter greens, choline, soluble fiber, and the plain truth about liquid fructose vs. black coffee and green tea.</p>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <button class="chart-shot" type="button" data-zoom="assets/img/kitchen-kit/chart-05-heart.webp" data-zoom-title="Fridge Chart 05 — Heart & Cholesterol Foods">
+              <img src="assets/img/kitchen-kit/chart-05-heart.webp" alt="Heart and Cholesterol Foods printable fridge chart" width="760" height="983" loading="lazy" decoding="async">
+            </button>
+            <div class="chart-meta">
+              <span class="chart-pill" style="background:var(--kit-crimson-bg);color:var(--kit-crimson)">Chart 05 · Lipids &amp; Vessels</span>
+              <h3>Heart &amp; Cholesterol</h3>
+              <p>Viscous soluble fibers that sweep excess LDL, plant sterols, omega-3s, and honest coconut-oil vs. egg-yolk facts.</p>
+            </div>
+          </article>
+
+          <article class="chart-card">
+            <button class="chart-shot" type="button" data-zoom="assets/img/kitchen-kit/chart-06-bp.webp" data-zoom-title="Fridge Chart 06 — High Blood Pressure (DASH)">
+              <img src="assets/img/kitchen-kit/chart-06-bp.webp" alt="High Blood Pressure DASH printable fridge chart" width="760" height="983" loading="lazy" decoding="async">
+            </button>
+            <div class="chart-meta">
+              <span class="chart-pill" style="background:var(--kit-amber-bg);color:var(--kit-amber)">Chart 06 · Low-Sodium DASH</span>
+              <h3>High Blood Pressure (DASH)</h3>
+              <p>Potassium- and nitrate-rich foods, the top hidden sodium culprits in bread and soup, and home cuff reading habits.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMPLETE BUNDLE OFFER + OPTIONAL +$9 ORDER BUMP -->
+    <section class="section" id="bundle-offer" aria-labelledby="offer-title">
+      <div class="wrap-wide">
+        <div class="section-head">
+          <span class="eyebrow"><span class="e-icon" aria-hidden="true">🎁</span>Everything in one download</span>
+          <h2 id="offer-title">Get the complete 5-PDF Kitchen Kit for $19</h2>
+          <p>Buy once, keep forever. Every file arrives immediately in one organized ZIP ready to read on your phone, tablet, or home printer.</p>
+        </div>
+
+        <div class="offer-grid">
+          <!-- Left: Itemized Value Stack -->
+          <div class="stack-card">
+            <div class="stack-head">
+              <div>
+                <h3>What’s inside the Core Bundle</h3>
+                <p>5 print-ready PDFs · 77 illustrated large-print pages</p>
+              </div>
+              <span class="chip ok">Save 75%</span>
+            </div>
+
+            <div class="stack-list">
+              <div class="stack-row">
+                <img class="stack-thumb" src="assets/img/kitchen-kit/main-cover.webp" alt="Main Handbook thumbnail" width="54" height="70" loading="lazy" data-zoom="assets/img/kitchen-kit/main-cover.webp" data-zoom-title="Main Handbook — Eat, Limit, Avoid After 50 (40 pages)">
+                <div class="stack-info">
+                  <b>Main Book: Eat, Limit, Avoid After 50 (40 pp)</b>
+                  <span>Master Food Decoder, 6 Organ Blueprints, 50 Kitchen Swaps, 14-Day 15-Min Meal Plans, Grocery Lists &amp; 30-Day Tracker.</span>
+                </div>
+                <div class="stack-val"><s>$29 value</s><strong>Included</strong></div>
+              </div>
+
+              <div class="stack-row">
+                <img class="stack-thumb" src="assets/img/kitchen-kit/chart-01-inflammation.webp" alt="6 Fridge Charts thumbnail" width="54" height="70" loading="lazy" data-zoom="assets/img/kitchen-kit/chart-01-inflammation.webp" data-zoom-title="Companion 1 — 6 Fridge-Ready Printable Charts">
+                <div class="stack-info">
+                  <b>Companion 1: 6 Fridge-Ready Printable Charts (6 pp)</b>
+                  <span>Anti-Inflammatory, Blood Sugar, Kidney &amp; PHOS, Fatty Liver, Heart &amp; Cholesterol, and High Blood Pressure (DASH).</span>
+                </div>
+                <div class="stack-val"><s>$15 value</s><strong>Included</strong></div>
+              </div>
+
+              <div class="stack-row">
+                <img class="stack-thumb" src="assets/img/kitchen-kit/comp2-cover.webp" alt="Magnesium and Vitamins Decoder thumbnail" width="54" height="70" loading="lazy" data-zoom="assets/img/kitchen-kit/comp2-cover.webp" data-zoom-title="Companion 2 — Magnesium, Vitamins & Supplement Decoder (12 pages)">
+                <div class="stack-info">
+                  <b>Companion 2: Magnesium, Vitamins &amp; Supplement Decoder (12 pp)</b>
+                  <span>All 6 magnesium forms compared, 10 food-first swaps, over-50 B12/D3 gaps, pairing rules &amp; doctor-visit supplement log.</span>
+                </div>
+                <div class="stack-val"><s>$12 value</s><strong>Included</strong></div>
+              </div>
+
+              <div class="stack-row">
+                <img class="stack-thumb" src="assets/img/kitchen-kit/comp3-cover.webp" alt="30 Healing Kitchen Drinks thumbnail" width="54" height="70" loading="lazy" data-zoom="assets/img/kitchen-kit/comp3-cover.webp" data-zoom-title="Companion 3 — 30 Healing Kitchen Drinks + Decision Wheel (13 pages)">
+                <div class="stack-info">
+                  <b>Companion 3: 30 Healing Kitchen Drinks &amp; Decision Wheel (13 pp)</b>
+                  <span>2–4 pantry ingredient teas, broths, and tonics with honest “What It Helps / Skip If...” safety notes + 1-page Wheel poster.</span>
+                </div>
+                <div class="stack-val"><s>$12 value</s><strong>Included</strong></div>
+              </div>
+
+              <div class="stack-row">
+                <img class="stack-thumb" src="assets/img/kitchen-kit/comp4-label.webp" alt="Grocery Label Red-Flag Card thumbnail" width="54" height="70" loading="lazy" data-zoom="assets/img/kitchen-kit/comp4-label.webp" data-zoom-title="Companion 4 — Grocery Label & Pantry Red-Flag Card (6 pages)">
+                <div class="stack-info">
+                  <b>Companion 4: Grocery Label &amp; Pantry Red-Flag Card (6 pp)</b>
+                  <span>5-second label scan, 25 sneaky names for hidden sugar, sodium &amp; PHOS traps, plus a printable cut-out wallet card.</span>
+                </div>
+                <div class="stack-val"><s>$9 value</s><strong>Included</strong></div>
+              </div>
+            </div>
+
+            <div class="stack-total-bar">
+              <span>Combined standalone value: <s>$77</s></span>
+              <b>Today’s bundle price: $19 one-time</b>
+            </div>
+          </div>
+
+          <!-- Right: Dark Checkout Card + Interactive +$9 Order Bump -->
+          <div class="buy-card">
+            <div class="fx" aria-hidden="true">
+              <i class="fx-line fx-t"></i><i class="fx-line fx-b"></i><i class="fx-line fx-l"></i><i class="fx-line fx-r"></i>
+              <i class="fx-mark fx-m1"></i><i class="fx-mark fx-m2"></i><i class="fx-mark fx-m3"></i><i class="fx-mark fx-m4"></i>
+            </div>
+
+            <div class="buy-inner">
+              <div class="buy-top">
+                <span class="kit-spread-tag" id="buy-summary-tag">5 PDFs · 77 Pages</span>
+                <span class="buy-save" id="buy-save-pill">Save $58</span>
+              </div>
+
+              <div>
+                <div class="buy-price-row">
+                  <span class="buy-price" id="buy-price">$19</span>
+                  <span class="buy-was" id="buy-was">$77</span>
+                </div>
+                <p class="buy-term">One-time payment · Instant digital PDF download</p>
+              </div>
+
+              <!-- Optional +$9 Order Bump -->
+              <div class="bump-box" id="bump-box">
+                <label class="bump-label" for="bump-toggle">
+                  <input type="checkbox" id="bump-toggle">
+                  <div>
+                    <div class="bump-head">
+                      <span class="chip label">Optional Add-On</span>
+                      <b>Add Body Clues &amp; Blood Test Numbers (+$9)</b>
+                    </div>
+                    <p class="bump-desc">14-page visual pocket guide: 6 “Where It Hurts” maps (belly, foot, knee, hip, shoulder, headache) + plain-English decoder for Home BP, eGFR, A1C, Cholesterol &amp; Liver labs.</p>
+                  </div>
+                </label>
+                <div class="bump-shots" aria-label="Preview pages of the Body Clues and Blood Test Numbers guide">
+                  <button type="button" data-zoom="assets/img/kitchen-kit/bump-cover.webp" data-zoom-title="Add-On Guide — Body Clues & Blood Test Numbers Cover">
+                    <img src="assets/img/kitchen-kit/bump-cover.webp" alt="Body Clues and Blood Test Numbers cover" width="220" height="285" loading="lazy">
+                  </button>
+                  <button type="button" data-zoom="assets/img/kitchen-kit/bump-belly.webp" data-zoom-title="Add-On Guide — Belly Pain: Where It Hurts Clue Map">
+                    <img src="assets/img/kitchen-kit/bump-belly.webp" alt="Belly pain quadrant clue map preview" width="220" height="285" loading="lazy">
+                  </button>
+                  <button type="button" data-zoom="assets/img/kitchen-kit/bump-bp.webp" data-zoom-title="Add-On Guide — Stop 10-30 Point Home Blood Pressure Cuff Errors">
+                    <img src="assets/img/kitchen-kit/bump-bp.webp" alt="Blood pressure reading errors checklist preview" width="220" height="285" loading="lazy">
+                  </button>
+                </div>
+              </div>
+
+              <a class="btn btn-go" id="buy-cta" href="https://basecalculator.com/s/kitchen-kit">
+                <span id="buy-cta-label">Get the 5-PDF Bundle — $19</span>
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+
+              <ul class="buy-perks">
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Download link sent straight to your email in seconds</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Print cleanly on any home printer (standard US Letter 8.5×11")</li>
+                <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>30-day no-questions-asked refund guarantee</li>
+              </ul>
+
+              <p class="buy-guarantee">Digital PDF download (nothing shipped in the mail). Not medical advice — designed to help you ask sharper questions and build steadier daily food habits alongside your doctor.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HONEST HEALTH GUARDRAILS -->
+    <section class="section" aria-labelledby="guard-title">
+      <div class="wrap-wide">
+        <div class="section-head">
+          <span class="eyebrow"><span class="e-icon" aria-hidden="true">🛡️</span>Straight talk</span>
+          <h2 id="guard-title">Practical food guidance — zero scare tactics or miracle claims</h2>
+        </div>
+
+        <div class="guard-grid">
+          <div class="guard-card">
+            <span class="chip ok">What this kit gives you</span>
+            <h3>Simple daily wins you can actually keep</h3>
+            <ul class="guard-list guard-yes">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>50 supermarket swaps</b> that replace hidden sugar, sodium, and refined oils without feeling deprived.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Clear medication &amp; organ cautions</b> (warfarin/Eliquis + turmeric, CKD Stage 3–5 potassium/phosphorus, peppermint + reflux, soaked chia).</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Grounded in real nutrition data</b> from USDA FoodData Central, American Heart Association, and NIH guidance.</span></li>
+            </ul>
+          </div>
+
+          <div class="guard-card">
+            <span class="chip fail">What we never promise</span>
+            <h3>No “cure overnight” nonsense</h3>
+            <ul class="guard-list guard-no">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span><b>No food replaces prescribed medicine.</b> Never stop blood pressure, diabetes, statin, or kidney prescriptions without your doctor.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span><b>No $90 detox teas or exotic powders.</b> Every drink and swap uses everyday ingredients already sold at normal grocery stores.</span></li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg><span><b>No rigid calorie counting or perfectionism.</b> Built around the realistic 80/20 plate rule so family dinners stay enjoyable.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap-wide">
+        <div class="section-head">
+          <span class="eyebrow"><span class="e-icon" aria-hidden="true">❓</span>Questions</span>
+          <h2 id="faq-title">Common questions before you download</h2>
+        </div>
+
+        <div class="qa-wrap">
+          <div class="qa">
+            <details open>
+              <summary>Is this a physical book or an instant digital download?</summary>
+              <p>It’s an instant digital PDF bundle (nothing is mailed, so there are no shipping fees or delays). Right after checkout you download one organized ZIP file containing all 5 print-ready PDFs (6 PDFs if you add the Body Clues &amp; Labs Pocket Guide).</p>
+            </details>
+            <details>
+              <summary>Can I read it on my phone or iPad, and print the charts at home?</summary>
+              <p>Yes to both. Every PDF is formatted in crisp US Letter (8.5 × 11 inches) with large, high-contrast typography so it reads comfortably on an iPad, phone, or computer and prints cleanly on any home color or black-and-white printer.</p>
+            </details>
+            <details>
+              <summary>I have kidney disease (CKD), diabetes, or take blood thinners — is it safe for me?</summary>
+              <p>These guides are general nutrition education, not personalized medical advice. Every chart and drink recipe includes plain-English “Skip If...” and “Doctor Note” callouts specifically flagging CKD Stage 3–5 mineral limits, insulin/sulfonylurea dose checks, and blood-thinner interactions. Always review food changes with your doctor or renal dietitian.</p>
+            </details>
+            <details>
+              <summary>What’s the difference between the $19 Core Bundle and the +$9 Add-On?</summary>
+              <p>The $19 Core Bundle covers 100% of the food and kitchen system (5 PDFs, 77 pages: Main Handbook, 6 Fridge Charts, Magnesium &amp; Vitamins Decoder, 30 Healing Kitchen Drinks, and Grocery Label Red-Flag Card). The optional +$9 Add-On adds a 6th PDF (14 pages) focused on visual body-clue maps (belly, foot, knee, hip, shoulder, headache) and plain-English explanations of 6 common lab numbers (BP, eGFR, A1C, Lipids, Liver Enzymes).</p>
+            </details>
+            <details>
+              <summary>Is there any monthly subscription or hidden fee?</summary>
+              <p>No. It is a single one-time payment of $19 (or $28 with the optional Labs &amp; Body Clues add-on). You own the files forever.</p>
+            </details>
+            <details>
+              <summary>What if I download it and decide it isn’t right for me?</summary>
+              <p>You’re covered by a 30-day money-back guarantee. Reply to your receipt email within 30 days and we’ll issue a full refund — no hoops to jump through.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL OFFER BANNER -->
+    <section class="section" aria-labelledby="final-title">
+      <div class="wrap-wide">
+        <div class="final-banner">
+          <div>
+            <span class="kit-spread-tag">5-PDF Kitchen Bundle · 77 Pages</span>
+            <h2 id="final-title" style="margin-top:14px">Make every grocery trip and meal easier after 50</h2>
+            <p>Keep the 6 color-coded charts on your fridge, the 50 swaps on your counter, and the label red-flag card in your wallet — all for one $19 download.</p>
+            <div class="final-actions">
+              <a class="btn btn-go" id="final-cta" href="#bundle-offer">Get the 5-PDF Bundle — $19
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+              </a>
+              <a class="btn btn-ghost" href="index.html">Try our 10 free tools</a>
+            </div>
+          </div>
+          <img src="assets/img/kitchen-kit/bundle-hero-spread.webp" alt="Complete 5-PDF Eat, Limit, Avoid Kitchen Kit" width="1600" height="920" loading="lazy" decoding="async">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="foot-grid">
+      <div class="foot-cta">
+        <h2>Explore our free nutrition tools</h2>
+        <p>Ten free calculators, kitchen generators, and daily nutrition quizzes right here on BaseCalculator.</p>
+        <a class="btn btn-light" href="index.html">Open all ten tools
+          <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+      </div>
+      <nav class="foot-col" aria-label="Calculators">
+        <h3>Calculators</h3>
+        <ul>
+          <li><a href="protein-combiner.html">Plant protein combiner</a></li>
+          <li><a href="fiber-gap-calculator.html">Fiber gap</a></li>
+          <li><a href="hidden-sugar-calculator.html">Hidden sugar score</a></li>
+          <li><a href="grocery-protein-optimizer.html">Grocery protein optimizer</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Kitchen">
+        <h3>Kitchen</h3>
+        <ul>
+          <li><a href="fridge-to-plate.html">Fridge to plate</a></li>
+          <li><a href="craving-swap.html">Craving swap</a></li>
+          <li><a href="label-decoder.html">Label decoder</a></li>
+        </ul>
+      </nav>
+      <nav class="foot-col" aria-label="Games">
+        <h3>Games</h3>
+        <ul>
+          <li><a href="higher-or-lower.html">Higher or lower</a></li>
+          <li><a href="balanced-plate.html">Balanced plate</a></li>
+          <li><a href="myth-or-fact.html">Myth or fact blitz</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-notes">
+      <p>© 2026 BaseCalculator · <a href="index.html">All ten free tools</a></p>
+      <p>Nutrient data: <a href="https://fdc.nal.usda.gov/" rel="noopener">USDA FoodData Central</a></p>
+      <p class="foot-disclaimer">General nutrition education only. Not medical advice, diagnosis, or treatment. Always consult your physician or registered dietitian.</p>
+    </div>
+    <div class="foot-sunrise" aria-hidden="true">
+      <div class="fs-glow"></div>
+      <div class="fs-fit"><span class="fs-word">BaseCalculator</span></div>
+    </div>
+  </footer>
+
+  <!-- Mobile Sticky Buy Bar -->
+  <a class="sticky-go" id="sticky-go" href="#bundle-offer" aria-hidden="true" tabindex="-1">
+    <span><b id="sticky-title">5-PDF Kitchen Kit</b><span class="sg-sub" id="sticky-sub">77 pages · Save 75% today</span></span>
+    <span class="btn" id="sticky-btn">Get Kit — $19
+      <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+    </span>
+  </a>
+
+  <!-- Page Zoom Lightbox -->
+  <dialog class="kit-lightbox" id="kit-lightbox" aria-label="Page preview">
+    <div class="lb-box">
+      <div class="lb-bar">
+        <span class="lb-title" id="lb-title">Page Preview</span>
+        <button class="lb-close" type="button" id="lb-close">Close</button>
+      </div>
+      <img id="lb-img" src="" alt="">
+    </div>
+  </dialog>
+
+  <script src="js/ui.js" defer></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg>';
+
+      var BOOKS = {
+        main: {
+          badge: 'Main Handbook · 40 Pages',
+          format: 'Large-Print 50+ Edition',
+          title: 'Eat, Limit, Avoid After 50',
+          desc: 'Your plain-English kitchen anchor. Turns confusing nutrition headlines into visual food decoders, 6 organ blueprints, 50 supermarket swaps, and a 14-day 15-minute meal framework.',
+          points: [
+            'The 80/20 Plate Rule After 50 — no calorie counting or food scales',
+            'Master Food Decoder for proteins, cooking oils, carbs, drinks & breakfasts',
+            '6 dedicated organ blueprints: Joints, Blood Sugar, Kidneys, Liver, Heart & Gut',
+            '50 “Instead of This → Eat That” swaps + 14-day meal plans & 30-day tracker'
+          ],
+          val: '$29',
+          pages: [
+            { src: 'assets/img/kitchen-kit/main-cover.webp', label: 'Cover', title: 'Main Handbook — Cover (40 Pages)' },
+            { src: 'assets/img/kitchen-kit/main-plate.webp', label: '80/20 Plate', title: 'Main Handbook — The 80/20 Plate Rule After 50' },
+            { src: 'assets/img/kitchen-kit/main-swaps.webp', label: '50 Swaps', title: 'Main Handbook — 10 Breakfast & Spread Swaps' }
+          ]
+        },
+        charts: {
+          badge: 'Companion 1 · 6 Printable Charts',
+          format: 'US Letter 8.5×11" Fridge Ready',
+          title: '6 Fridge-Ready “Eat, Limit, Avoid” Charts',
+          desc: 'Six single-page color-coded reference posters designed to print and magnet straight onto your refrigerator. Glance before breakfast, lunch, or dinner.',
+          points: [
+            'Anti-Inflammatory & Joints + Blood Sugar / Low-Glycemic charts',
+            'Kidney-Friendly (with PHOS & CKD 3–5 notes) + Fatty Liver Support',
+            'Heart & Cholesterol + High Blood Pressure (DASH Low-Sodium)',
+            'Each sheet packs a Myth vs. Reality fact-check and a 2-minute daily win'
+          ],
+          val: '$15',
+          pages: [
+            { src: 'assets/img/kitchen-kit/chart-01-inflammation.webp', label: 'Anti-Inflam', title: 'Fridge Chart 01 — Anti-Inflammatory Foods' },
+            { src: 'assets/img/kitchen-kit/chart-03-kidney.webp', label: 'Kidney', title: 'Fridge Chart 03 — Kidney-Friendly Foods' },
+            { src: 'assets/img/kitchen-kit/chart-02-blood-sugar.webp', label: 'Blood Sugar', title: 'Fridge Chart 02 — Blood Sugar & Glycemic Guide' }
+          ]
+        },
+        comp2: {
+          badge: 'Companion 2 · 12 Pages',
+          format: 'Supplement & Nutrient Guide',
+          title: 'Magnesium, Vitamins & Supplement Decoder',
+          desc: 'Stop staring at a wall of pill bottles wondering which form actually absorbs. Decodes the 6 common types of magnesium, 10 food-first swaps, and what shifts after 50.',
+          points: [
+            'All 6 magnesium forms side by side (Glycinate, Citrate, Oxide, L-Threonate, Malate, Taurate)',
+            '10 everyday supermarket foods that beat pricey over-the-counter bottles',
+            '4 nutrients that drop after 50 (B12, Vitamin D3, Protein/Leucine, Omega-3)',
+            'Includes a 1-page printable “My Supplement & Medication List” for doctor visits'
+          ],
+          val: '$12',
+          pages: [
+            { src: 'assets/img/kitchen-kit/comp2-cover.webp', label: 'Cover', title: 'Companion 2 — Magnesium, Vitamins & Supplement Decoder' },
+            { src: 'assets/img/kitchen-kit/comp2-magnesium.webp', label: '6 Mag Forms', title: 'Companion 2 — Not All Magnesium Is the Same' },
+            { src: 'assets/img/kitchen-kit/comp2-over50.webp', label: 'Over-50 Gaps', title: 'Companion 2 — 4 Nutrients That Matter More After 50' }
+          ]
+        },
+        comp3: {
+          badge: 'Companion 3 · 13 Pages',
+          format: '30 Pantry Recipes + Wheel',
+          title: '30 Healing Kitchen Drinks & Home Remedies',
+          desc: 'Simple 2- to 4-ingredient teas, spice infusions, and broths for morning energy, bloating, evening calm, throat comfort, and circulation — with zero internet hype.',
+          points: [
+            '30 fast pantry recipes grouped by goal (Morning, Digestion, Sleep, Seasonal, Joints)',
+            'Every single recipe pairs “What It Actually Helps” with “Skip If...” safety notes',
+            'Up-front Hype Filter separating real kitchen comfort from viral cure claims',
+            'Includes a 1-page printable “Symptom-to-Cup Decision Wheel” for your tea cabinet'
+          ],
+          val: '$12',
+          pages: [
+            { src: 'assets/img/kitchen-kit/comp3-cover.webp', label: 'Cover', title: 'Companion 3 — 30 Healing Kitchen Drinks & Remedies' },
+            { src: 'assets/img/kitchen-kit/comp3-recipes.webp', label: 'Recipes', title: 'Companion 3 — Kitchen Recipes #01–#03' },
+            { src: 'assets/img/kitchen-kit/comp3-wheel.webp', label: 'Drink Wheel', title: 'Companion 3 — Symptom-to-Cup Decision Wheel' }
+          ]
+        },
+        comp4: {
+          badge: 'Companion 4 · 6 Pages',
+          format: 'Supermarket Cheat System',
+          title: 'The Grocery Label & Pantry Red-Flag Card',
+          desc: 'Ignore the marketing claims on the front of the box. Flip any package over and spot hidden sugar, sodium traps, and “PHOS” kidney additives in 5 seconds flat.',
+          points: [
+            'Annotated 5-second Nutrition Facts label scan — exact 5 lines to check first',
+            '25 sneaky aliases food makers use to hide sugar across 3–4 ingredients',
+            'Front-of-box claim myths (“Multigrain”, “Low-Fat”, “No Added Sugar”)',
+            'Printable fold-in-half Cut-Out Supermarket Wallet Card for shopping trips'
+          ],
+          val: '$9',
+          pages: [
+            { src: 'assets/img/kitchen-kit/comp4-label.webp', label: '5-Sec Scan', title: 'Companion 4 — The 5-Second Grocery Label Scan' },
+            { src: 'assets/img/kitchen-kit/comp4-sugars.webp', label: '25 Sugars', title: 'Companion 4 — 25 Sneaky Names for Hidden Sugar' },
+            { src: 'assets/img/kitchen-kit/comp4-wallet.webp', label: 'Wallet Card', title: 'Companion 4 — Cut-Out Supermarket Cheat Card' }
+          ]
+        }
+      };
+
+      var currentBook = 'main';
+      var currentPageIdx = 0;
+
+      var expBadge = document.getElementById('exp-badge');
+      var expFormat = document.getElementById('exp-format');
+      var expTitle = document.getElementById('exp-title');
+      var expDesc = document.getElementById('exp-desc');
+      var expPoints = document.getElementById('exp-points');
+      var expVal = document.getElementById('exp-val');
+      var expMainImg = document.getElementById('exp-main-img');
+      var expMainBtn = document.getElementById('exp-main-btn');
+      var expThumbs = document.getElementById('exp-thumbs');
+      var tabBtns = Array.prototype.slice.call(document.querySelectorAll('#book-tabs [data-book]'));
+
+      function renderPage(idx) {
+        var b = BOOKS[currentBook];
+        currentPageIdx = idx;
+        var pg = b.pages[idx];
+        expMainImg.src = pg.src;
+        expMainImg.alt = pg.title;
+        expMainBtn.dataset.zoom = pg.src;
+        expMainBtn.dataset.zoomTitle = pg.title;
+        var tBtns = expThumbs.querySelectorAll('.thumb-btn');
+        for (var i = 0; i < tBtns.length; i++) {
+          tBtns[i].setAttribute('aria-pressed', String(i === idx));
+        }
+      }
+
+      function renderBook(key) {
+        currentBook = key;
+        var b = BOOKS[key];
+        expBadge.textContent = b.badge;
+        expFormat.textContent = b.format;
+        expTitle.textContent = b.title;
+        expDesc.textContent = b.desc;
+        expPoints.innerHTML = b.points.map(function (pt) {
+          return '<li>' + CHECK_SVG + '<span>' + pt + '</span></li>';
+        }).join('');
+        expVal.innerHTML = 'Standalone value: <s>' + b.val + '</s> <b>Included in $19 bundle</b>';
+
+        tabBtns.forEach(function (btn) {
+          var on = btn.dataset.book === key;
+          btn.setAttribute('aria-pressed', String(on));
+          btn.setAttribute('aria-selected', String(on));
+        });
+
+        expThumbs.innerHTML = b.pages.map(function (pg, i) {
+          return '<button class="thumb-btn" type="button" aria-pressed="' + (i === 0 ? 'true' : 'false') + '" data-pg="' + i + '">' +
+            '<img src="' + pg.src + '" alt="' + pg.title + '" width="240" height="310" loading="lazy">' +
+            '<span class="thumb-lbl">' + pg.label + '</span></button>';
+        }).join('');
+
+        expThumbs.querySelectorAll('.thumb-btn').forEach(function (tb) {
+          tb.addEventListener('click', function () {
+            renderPage(Number(tb.dataset.pg));
+          });
+        });
+
+        renderPage(0);
+      }
+
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          renderBook(btn.dataset.book);
+        });
+      });
+
+      document.querySelectorAll('[data-jump-book]').forEach(function (el) {
+        el.addEventListener('click', function () {
+          renderBook(el.dataset.jumpBook);
+          var target = document.getElementById('whats-inside');
+          if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      renderBook('main');
+
+      /* Lightbox zoom for any page preview */
+      var dialog = document.getElementById('kit-lightbox');
+      var lbImg = document.getElementById('lb-img');
+      var lbTitle = document.getElementById('lb-title');
+      var lbClose = document.getElementById('lb-close');
+
+      function openZoom(src, title) {
+        if (!dialog || !src) return;
+        lbImg.src = src;
+        lbImg.alt = title || 'Page preview';
+        lbTitle.textContent = title || 'Page preview';
+        if (typeof dialog.showModal === 'function') dialog.showModal();
+      }
+
+      document.addEventListener('click', function (e) {
+        var trigger = e.target.closest('[data-zoom]');
+        if (!trigger) return;
+        e.preventDefault();
+        openZoom(trigger.dataset.zoom, trigger.dataset.zoomTitle || trigger.getAttribute('alt'));
+      });
+
+      if (lbClose && dialog) {
+        lbClose.addEventListener('click', function () { dialog.close(); });
+        dialog.addEventListener('click', function (e) {
+          if (e.target === dialog) dialog.close();
+        });
+      }
+
+      /* Interactive +$9 Order Bump Toggle */
+      var bumpToggle = document.getElementById('bump-toggle');
+      var bumpBox = document.getElementById('bump-box');
+      var buySummaryTag = document.getElementById('buy-summary-tag');
+      var buySavePill = document.getElementById('buy-save-pill');
+      var buyPrice = document.getElementById('buy-price');
+      var buyWas = document.getElementById('buy-was');
+      var buyCta = document.getElementById('buy-cta');
+      var buyCtaLabel = document.getElementById('buy-cta-label');
+      var stickyTitle = document.getElementById('sticky-title');
+      var stickySub = document.getElementById('sticky-sub');
+      var stickyBtn = document.getElementById('sticky-btn');
+
+      function syncOffer() {
+        var withBump = !!(bumpToggle && bumpToggle.checked);
+        if (bumpBox) bumpBox.classList.toggle('is-checked', withBump);
+        if (withBump) {
+          buySummaryTag.textContent = '6 PDFs · 91 Pages (Complete)';
+          buySavePill.textContent = 'Save $68';
+          buyPrice.textContent = '$28';
+          buyWas.textContent = '$96';
+          buyCtaLabel.textContent = 'Get the Complete 6-PDF Kit — $28';
+          buyCta.href = 'https://basecalculator.com/s/kitchen-kit-complete';
+          if (stickyTitle) stickyTitle.textContent = 'Complete 6-PDF Kit';
+          if (stickySub) stickySub.textContent = '91 pages incl. Labs Guide';
+          if (stickyBtn) stickyBtn.firstChild.nodeValue = 'Get Kit — $28 ';
+        } else {
+          buySummaryTag.textContent = '5 PDFs · 77 Pages';
+          buySavePill.textContent = 'Save $58';
+          buyPrice.textContent = '$19';
+          buyWas.textContent = '$77';
+          buyCtaLabel.textContent = 'Get the 5-PDF Bundle — $19';
+          buyCta.href = 'https://basecalculator.com/s/kitchen-kit';
+          if (stickyTitle) stickyTitle.textContent = '5-PDF Kitchen Kit';
+          if (stickySub) stickySub.textContent = '77 pages · Save 75% today';
+          if (stickyBtn) stickyBtn.firstChild.nodeValue = 'Get Kit — $19 ';
+        }
+      }
+      if (bumpToggle) bumpToggle.addEventListener('change', syncOffer);
+
+      /* Mobile sticky CTA: shows after hero, hides on offer & final sections */
+      var bar = document.getElementById('sticky-go');
+      var hero = document.getElementById('hero-top');
+      var offer = document.getElementById('bundle-offer');
+      var finalSec = document.querySelector('.final-banner');
+      if (bar && hero && 'IntersectionObserver' in window) {
+        var heroOn = true, offerOn = false, finalOn = false;
+        var syncSticky = function () {
+          var show = !heroOn && !offerOn && !finalOn;
+          bar.classList.toggle('show', show);
+          bar.setAttribute('aria-hidden', String(!show));
+          bar.tabIndex = show ? 0 : -1;
+        };
+        new IntersectionObserver(function (e) { heroOn = e[0].isIntersecting; syncSticky(); }).observe(hero);
+        if (offer) new IntersectionObserver(function (e) { offerOn = e[0].isIntersecting; syncSticky(); }).observe(offer);
+        if (finalSec) new IntersectionObserver(function (e) { finalOn = e[0].isIntersecting; syncSticky(); }).observe(finalSec);
+      }
+    })();
+  </script>
+  <!-- 100% privacy-first analytics -->
+  <script async data-hostname="basecalculator.com" src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+</body>
+</html>

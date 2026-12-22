@@ -266,13 +266,15 @@ function nav(current, group) {
       ${groupLink('calc')}
       ${groupLink('kitchen')}
       ${groupLink('games')}
-      <a href="index.html#sources">Sources</a>
+      <a href="eat-limit-avoid-kit.html">Kitchen Kit</a>
     </nav>
     <div class="nav-end">
-      <a class="nav-cta" href="myth-or-fact.html">Today's quiz</a>
+      <a class="nav-cta" href="eat-limit-avoid-kit.html">5-PDF Kit · $19</a>
       <button class="nav-menu-btn" type="button" aria-expanded="false" aria-controls="nav-panel" aria-label="Open menu"><span></span></button>
     </div>
     <div class="nav-panel" id="nav-panel" data-open="false">
+      <p class="nav-panel-label">Printable Bundle</p>
+      <a href="eat-limit-avoid-kit.html"><span><span aria-hidden="true">🥗</span> Eat, Limit, Avoid Kitchen Kit ($19)</span> <span aria-hidden="true">→</span></a>
 ${Object.keys(GROUPS).map((g) => `      <p class="nav-panel-label">${GROUPS[g].name}</p>
 ${TOOLS.filter((t) => t.group === g).map((t) => `      <a href="${href(t)}"${current === t.slug ? ' aria-current="page"' : ''}><span><span aria-hidden="true">${t.emoji}</span> ${esc(t.short)}</span> <span aria-hidden="true">→</span></a>`).join('\n')}`).join('\n')}
     </div>
@@ -371,6 +373,27 @@ ${board}
           </ul>
         </div>
       </nav>
+    </section>
+
+    <section class="section" id="kitchen-kit" aria-labelledby="kit-title">
+      <div class="wrap-wide">
+        <div class="kit-spot">
+          <div>
+            <span class="chip">5-PDF Printable Bundle · 77 Pages</span>
+            <h2 id="kit-title">The Everyday Eat, Limit, Avoid Kitchen Kit</h2>
+            <p>One 40-page visual handbook plus 4 fridge-ready companions (6 printable charts, Magnesium &amp; Vitamins Decoder, 30 Healing Kitchen Drinks, and Grocery Label Red-Flag Card) built for adults 50+.</p>
+            <div class="kit-spot-actions">
+              <a class="btn btn-light" href="eat-limit-avoid-kit.html">See what's inside the bundle
+                ${ARROW}
+              </a>
+              <span class="kit-spot-meta"><s>$77</s> $19 one-time</span>
+            </div>
+          </div>
+          <a href="eat-limit-avoid-kit.html" aria-label="Preview the Eat, Limit, Avoid Kitchen Kit">
+            <img src="assets/img/kitchen-kit/bundle-hero-spread.webp" alt="Five printable PDFs in the Eat, Limit, Avoid Kitchen Kit" width="1600" height="920" loading="lazy" decoding="async">
+          </a>
+        </div>
+      </div>
     </section>
 
     <section class="section" id="sources" aria-labelledby="sources-title">
